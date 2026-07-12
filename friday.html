@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Friday — Nick0</title>
-<meta name="description" content="Friday: an autonomous AI agent that controlled your Mac using computer vision and chain of thought reasoning. No APIs, no cloud. Built by Nicolas Philippe.">
-<meta property="og:title" content="Friday — Nick0">
-<meta property="og:description" content="The AI that controlled your Mac. Autonomous agent using computer vision and reasoning.">
+<title>Friday · Nick0</title>
+<meta name="description" content="Friday : un agent IA autonome qui contrôlait votre Mac grâce à la vision par ordinateur et au raisonnement en chaîne de pensée. Sans API, sans cloud. Créé par Nicolas Philippe.">
+<meta property="og:title" content="Friday · Nick0">
+<meta property="og:description" content="L'IA qui contrôlait votre Mac. Agent autonome basé sur la vision par ordinateur et le raisonnement.">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/friday">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/friday">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +25,7 @@ a{color:inherit;text-decoration:none}
 .back-nav{padding:28px 48px;border-bottom:1px solid #f0f0f0}
 .back-link{font-family:'DM Mono',monospace;font-size:13px;color:#999;transition:color 0.15s;letter-spacing:0.01em}
 .back-link:hover{color:#0a0a0a}
+.langsw{display:inline-flex;gap:8px;margin-right:16px;vertical-align:middle}.langsw a{font-size:15px;line-height:1;opacity:.35;transition:opacity .15s;text-decoration:none}.langsw a.on,.langsw a:hover{opacity:1}
 
 /* HERO */
 .project-hero{padding:80px 48px 72px;max-width:720px;margin:0 auto;text-align:center}
@@ -108,15 +111,16 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <body>
 
 <div class="back-nav">
-<a href="/" class="back-link">&larr; Back to portfolio</a>
+<span class="langsw"><a href="/friday" aria-label="Français" lang="fr" class="on">🇫🇷</a><a href="/en/friday" aria-label="English" lang="en">🇬🇧</a></span>
+<a href="/" class="back-link">&larr; Retour au portfolio</a>
 </div>
 
 <header class="project-hero">
-<div class="project-tag reveal">Autonomous Agent &middot; Computer Vision &middot; macOS</div>
+<div class="project-tag reveal">Agent autonome &middot; Vision par ordinateur &middot; macOS</div>
 <h1 class="project-title reveal">Friday</h1>
-<p class="project-subtitle reveal">The AI that controlled your Mac.</p>
+<p class="project-subtitle reveal">L'IA qui contrôlait votre Mac.</p>
 <div class="project-meta reveal">
-<span>September 2025</span> &middot; <span>January 2026</span> &middot; <span>Solo project</span>
+<span>Septembre 2025</span> &middot; <span>Janvier 2026</span> &middot; <span>Projet solo</span>
 </div>
 </header>
 
@@ -124,128 +128,128 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- WHAT WAS FRIDAY -->
 <div class="content-section reveal">
-<div class="content-label">What was Friday</div>
-<h2 class="content-heading">An autonomous AI agent for macOS</h2>
-<p>Friday wasn't a chatbot or a voice assistant. It was an autonomous agent that could see the screen, move the mouse, type on the keyboard, and complete complex tasks on its own. No APIs, no cloud, no shortcuts. It used computer vision and chain of thought reasoning to perceive the display and decide what to do next, exactly like a human sitting at a computer. Except faster, and it never got tired.</p>
+<div class="content-label">Friday, c'était quoi</div>
+<h2 class="content-heading">Un agent IA autonome pour macOS</h2>
+<p>Friday n'était ni un chatbot ni un assistant vocal. C'était un agent autonome capable de voir l'écran, de bouger la souris, de taper au clavier et d'accomplir seul des tâches complexes. Pas d'API, pas de cloud, pas de raccourcis. Il s'appuyait sur la vision par ordinateur et un raisonnement en chaîne de pensée pour percevoir l'affichage et décider de la suite, exactement comme un humain assis devant un ordinateur. En plus rapide, et sans jamais se fatiguer.</p>
 
 <div class="metrics-row">
 <div class="metric-card">
 <div class="metric-val">100%</div>
-<div class="metric-label">On device</div>
+<div class="metric-label">En local</div>
 </div>
 <div class="metric-card">
 <div class="metric-val">0</div>
-<div class="metric-label">APIs used</div>
+<div class="metric-label">API utilisée</div>
 </div>
 <div class="metric-card">
 <div class="metric-val">V2</div>
-<div class="metric-label">Final version</div>
+<div class="metric-label">Version finale</div>
 </div>
 </div>
 </div>
 
 <!-- HOW IT WORKED -->
 <div class="content-section reveal">
-<div class="content-label">How it worked</div>
-<h2 class="content-heading">See the screen, understand it, act on it</h2>
-<p>Friday continuously screenshotted the display, ran OCR and vision models on it, and built a mental model of everything visible: buttons, text fields, menus, windows. From that understanding, it decided what to do next.</p>
-<p>It could click, type, scroll, switch apps, and chain multi step workflows across different programs. For complex tasks, it used chain of thought reasoning to break the problem down and execute each step in sequence.</p>
-<p>The most interesting behavior was tool delegation. Friday understood which app was best for which job. Need to write something? It opened ChatGPT. Build a presentation? Gamma. Design work? Canva. Research? Perplexity. It picked the right tool, just like you would.</p>
+<div class="content-label">Fonctionnement</div>
+<h2 class="content-heading">Voir l'écran, le comprendre, agir dessus</h2>
+<p>Friday capturait l'écran en continu, y appliquait de l'OCR et des modèles de vision, puis construisait un modèle mental de tout ce qui était visible : boutons, champs de texte, menus, fenêtres. À partir de cette compréhension, il décidait de l'action suivante.</p>
+<p>Il pouvait cliquer, taper, faire défiler, changer d'application et enchaîner des tâches en plusieurs étapes à travers différents programmes. Face à un problème complexe, il utilisait un raisonnement en chaîne de pensée pour le découper et exécuter chaque étape dans l'ordre.</p>
+<p>Le comportement le plus intéressant : la délégation d'outils. Friday savait quelle application convenait à quel travail. Besoin d'écrire un texte ? Il ouvrait ChatGPT. De monter une présentation ? Gamma. De faire du design ? Canva. De chercher une info ? Perplexity. Il choisissait le bon outil, comme vous l'auriez fait.</p>
 
 <div class="pipeline">
-<span class="step">1. Screenshot</span> <span class="desc">capture the full screen at regular intervals</span>
+<span class="step">1. Capture d'écran</span> <span class="desc">capturer l'écran complet à intervalles réguliers</span>
 <span class="arrow">&darr;</span>
-<span class="step">2. OCR + Vision</span> <span class="desc">extract all text, identify UI elements</span>
+<span class="step">2. OCR + Vision</span> <span class="desc">extraire tout le texte, identifier les éléments d'interface</span>
 <span class="arrow">&darr;</span>
-<span class="step">3. State Model</span> <span class="desc">build a structured representation of what is on screen</span>
+<span class="step">3. Modèle d'état</span> <span class="desc">construire une représentation structurée de ce qui est à l'écran</span>
 <span class="arrow">&darr;</span>
-<span class="step">4. Reasoning</span> <span class="desc">chain of thought to decide the next action</span>
+<span class="step">4. Raisonnement</span> <span class="desc">chaîne de pensée pour décider de la prochaine action</span>
 <span class="arrow">&darr;</span>
-<span class="step">5. Execution</span> <span class="desc">mouse click, keyboard input, scroll, or app switch</span>
+<span class="step">5. Exécution</span> <span class="desc">clic souris, saisie clavier, défilement ou changement d'application</span>
 <span class="arrow">&darr;</span>
-<span class="step">6. Verification</span> <span class="desc">re-capture, confirm the action succeeded, continue</span>
-<span class="arrow">&circlearrowleft; loop</span>
+<span class="step">6. Vérification</span> <span class="desc">recapturer, confirmer que l'action a réussi, continuer</span>
+<span class="arrow">&circlearrowleft; boucle</span>
 </div>
 </div>
 
 <!-- WHAT FRIDAY COULD DO -->
 <div class="content-section reveal">
-<div class="content-label">Capabilities</div>
-<h2 class="content-heading">What Friday could actually do</h2>
+<div class="content-label">Capacités</div>
+<h2 class="content-heading">Ce que Friday savait vraiment faire</h2>
 <ul class="capability-list">
-<li>Build full presentations: open the app, write content, add slides, format the layout</li>
-<li>Draft and send emails: navigate to the mail client, compose, review, send</li>
-<li>Research across multiple sources, compile findings, output a structured summary</li>
-<li>Process PDFs: open, extract key info, reorganize content</li>
-<li>Navigate complex interfaces with nested menus, dropdowns, and multi page forms</li>
-<li>Switch between apps seamlessly, carrying context from one tool to the next</li>
-<li>Handle errors and unexpected states by recognizing failures and adapting on the fly</li>
+<li>Construire des présentations complètes : ouvrir l'application, rédiger le contenu, ajouter des slides, soigner la mise en page</li>
+<li>Rédiger et envoyer des emails : ouvrir le client mail, composer, relire, envoyer</li>
+<li>Mener des recherches sur plusieurs sources, compiler les résultats, produire une synthèse structurée</li>
+<li>Traiter des PDF : ouvrir, extraire les infos clés, réorganiser le contenu</li>
+<li>Naviguer dans des interfaces complexes avec menus imbriqués, listes déroulantes et formulaires en plusieurs pages</li>
+<li>Passer d'une application à l'autre sans rupture, en gardant le contexte d'un outil au suivant</li>
+<li>Gérer les erreurs et les états imprévus en reconnaissant les échecs et en s'adaptant à la volée</li>
 </ul>
 </div>
 
 <!-- TWO VERSIONS -->
 <div class="content-section reveal">
-<div class="content-label">Evolution</div>
-<h2 class="content-heading">Two versions, both fully on device</h2>
-<p>Friday went through two major iterations. No external servers or cloud processing in either.</p>
+<div class="content-label">Évolution</div>
+<h2 class="content-heading">Deux versions, toutes deux entièrement en local</h2>
+<p>Friday a connu deux itérations majeures. Aucun serveur externe ni traitement cloud, ni dans l'une ni dans l'autre.</p>
 
 <div class="versions-grid">
 <div class="version-card">
 <h4>V1</h4>
-<p>Proof of concept. Basic screen reading, simple action execution, linear reasoning. Minimal error handling, but it proved the core idea: an AI could perceive a GUI and interact with it through synthetic input.</p>
+<p>Preuve de concept. Lecture d'écran basique, exécution d'actions simples, raisonnement linéaire. Une gestion d'erreurs minimale, mais l'idée centrale était validée : une IA pouvait percevoir une interface graphique et interagir avec elle par des entrées synthétiques.</p>
 </div>
 <div class="version-card">
 <h4>V2</h4>
-<p>The real version. Deeper reasoning chains that planned several steps ahead, robust error recovery, smarter action planning for complex tasks. The perception pipeline got significantly more accurate too.</p>
+<p>La vraie version. Des chaînes de raisonnement plus profondes qui planifiaient plusieurs étapes à l'avance, une récupération d'erreurs robuste, une planification d'actions plus fine pour les tâches complexes. Le pipeline de perception a aussi gagné nettement en précision.</p>
 </div>
 </div>
 </div>
 
 <!-- WHY IT MATTERED -->
 <div class="content-section reveal">
-<div class="content-label">Why it mattered</div>
-<h2 class="content-heading">The real takeaway</h2>
-<p>Friday proved that an AI brain could perceive and act on a complex environment in real time. Not through APIs or pre programmed scripts. It literally saw the interface and interacted with it the way a human would. That's a fundamentally different approach from most AI tools, which work behind the scenes through programmatic interfaces.</p>
+<div class="content-label">Pourquoi c'était important</div>
+<h2 class="content-heading">La vraie leçon</h2>
+<p>Friday a prouvé qu'un cerveau IA pouvait percevoir un environnement complexe et agir dessus en temps réel. Pas via des API ni des scripts préprogrammés. Il voyait littéralement l'interface et interagissait avec elle comme un humain l'aurait fait. Une approche fondamentalement différente de la plupart des outils IA, qui travaillent en coulisses via des interfaces programmatiques.</p>
 
 <div class="insight">
-<p>If a brain can control a screen by seeing and acting on it, what happens when the environment is not a screen but a physical robot body? That question became the foundation of 20n.</p>
+<p>Si un cerveau peut contrôler un écran en le voyant et en agissant dessus, que se passe-t-il quand l'environnement n'est plus un écran mais un corps de robot physique ? Cette question est devenue la fondation de 20n.</p>
 </div>
 
-<p>The perception · reasoning · action loop that powered Friday is the same loop that powers biological organisms. Friday ran it in a digital environment. The natural next step was to run it in the physical world. That's what led Nick0 to leave Friday behind and go all in on robotics.</p>
+<p>La boucle perception · raisonnement · action qui animait Friday est la même que celle des organismes vivants. Friday la faisait tourner dans un environnement numérique. L'étape suivante, logique, était de la faire tourner dans le monde physique. C'est ce qui a poussé Nick0 à laisser Friday derrière lui pour se consacrer entièrement à la robotique.</p>
 </div>
 
 <!-- WHY IT STOPPED -->
 <div class="content-section reveal">
-<div class="content-label">Why it stopped</div>
-<h2 class="content-heading">The concept was proven. The real frontier was elsewhere.</h2>
-<p>Controlling a screen was the proof of concept. But a screen is a controlled, predictable, 2D environment. A physical robot body deals with gravity, friction, inertia, and a world that doesn't pause when you stop to think. That's where the real difficulty is, and that's where the real impact would come from. So Nick0 went all in on robotics. Friday's core architecture (the perception · reasoning · action loop, the continuous state monitoring) became the conceptual foundation of <strong>20n Research Laboratory</strong>. Friday was not abandoned. It graduated.</p>
+<div class="content-label">Pourquoi ça s'est arrêté</div>
+<h2 class="content-heading">Le concept était prouvé. La vraie frontière était ailleurs.</h2>
+<p>Contrôler un écran, c'était la preuve de concept. Mais un écran reste un environnement 2D, contrôlé et prévisible. Un corps de robot physique doit composer avec la gravité, les frottements, l'inertie et un monde qui ne se met pas en pause quand on s'arrête pour réfléchir. C'est là que se trouve la vraie difficulté, et c'est là que l'impact serait le plus fort. Nick0 s'est donc consacré entièrement à la robotique. L'architecture de Friday (la boucle perception · raisonnement · action, la surveillance continue de l'état) est devenue la fondation conceptuelle du <strong>20n Research Laboratory</strong>. Friday n'a pas été abandonné. Il a obtenu son diplôme.</p>
 </div>
 
 <div class="divider"></div>
 
 <!-- TECHNICAL STACK -->
 <div class="content-section reveal">
-<div class="content-label">Technical stack</div>
-<h2 class="content-heading">Built with</h2>
-<p>Intentionally minimal. Just what's needed to capture the screen, understand it, reason about it, and act on it.</p>
+<div class="content-label">Stack technique</div>
+<h2 class="content-heading">Construit avec</h2>
+<p>Volontairement minimal. Juste ce qu'il faut pour capturer l'écran, le comprendre, raisonner dessus et agir.</p>
 <div class="stack-row">
 <span class="stack-tag">Python</span>
-<span class="stack-tag">Computer Vision</span>
+<span class="stack-tag">Vision par ordinateur</span>
 <span class="stack-tag">OCR (Tesseract)</span>
 <span class="stack-tag">pyautogui</span>
-<span class="stack-tag">LLM Reasoning</span>
-<span class="stack-tag">Screenshots</span>
+<span class="stack-tag">Raisonnement LLM</span>
+<span class="stack-tag">Captures d'écran</span>
 <span class="stack-tag">macOS</span>
 </div>
 </div>
 
 <!-- LINKS -->
 <div class="content-section reveal">
-<div class="content-label">Links</div>
-<p>Friday is no longer active. The website now serves as a transition page pointing to 20n, the project that grew directly out of Friday's core ideas.</p>
+<div class="content-label">Liens</div>
+<p>Friday n'est plus actif. Le site sert désormais de page de transition vers 20n, le projet né directement des idées fondatrices de Friday.</p>
 <div class="project-links">
 <a href="https://usefriday.app" target="_blank" rel="noopener" class="project-link">usefriday.app &rarr;</a>
-<a href="/" class="project-link">&larr; Back to portfolio</a>
+<a href="/" class="project-link">&larr; Retour au portfolio</a>
 </div>
 </div>
 

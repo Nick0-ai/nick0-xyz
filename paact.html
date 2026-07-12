@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PAACT — Nick0</title>
-<meta name="description" content="PAACT: an iOS app where you bet real money on your goals. Built in seven days after winning first place at Innov Hack Paris. Commitment contracts powered by behavioral economics.">
-<meta property="og:title" content="PAACT — Nick0">
-<meta property="og:description" content="Bet real money on your goals. Commitment contracts meet behavioral economics.">
+<title>PAACT · Nick0</title>
+<meta name="description" content="PAACT : une app iOS où vous misez de l'argent réel sur vos objectifs. Construite en sept jours après une première place à Innov Hack Paris. Des contrats d'engagement fondés sur l'économie comportementale.">
+<meta property="og:title" content="PAACT · Nick0">
+<meta property="og:description" content="Misez de l'argent réel sur vos objectifs. Les contrats d'engagement rencontrent l'économie comportementale.">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/paact">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/paact">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +25,7 @@ a{color:inherit;text-decoration:none}
 .back-nav{padding:28px 48px;border-bottom:1px solid #f0f0f0}
 .back-link{font-family:'DM Mono',monospace;font-size:13px;color:#999;transition:color 0.15s;letter-spacing:0.01em}
 .back-link:hover{color:#0a0a0a}
+.langsw{display:inline-flex;gap:8px;margin-right:16px;vertical-align:middle}.langsw a{font-size:15px;line-height:1;opacity:.35;transition:opacity .15s;text-decoration:none}.langsw a.on,.langsw a:hover{opacity:1}
 
 /* HERO */
 .project-hero{padding:80px 48px 72px;max-width:720px;margin:0 auto;text-align:center}
@@ -104,15 +107,16 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <body>
 
 <div class="back-nav">
-<a href="/" class="back-link">&larr; Back to portfolio</a>
+<span class="langsw"><a href="/paact" aria-label="Français" lang="fr" class="on">🇫🇷</a><a href="/en/paact" aria-label="English" lang="en">🇬🇧</a></span>
+<a href="/" class="back-link">&larr; Retour au portfolio</a>
 </div>
 
 <header class="project-hero">
-<div class="project-tag reveal">iOS App &middot; Commitment Contracts &middot; Behavioral Economics</div>
+<div class="project-tag reveal">App iOS &middot; Contrats d'engagement &middot; Économie comportementale</div>
 <h1 class="project-title reveal">PAACT</h1>
-<p class="project-subtitle reveal">Bet real money on your goals.</p>
+<p class="project-subtitle reveal">Misez de l'argent réel sur vos objectifs.</p>
 <div class="project-meta reveal">
-<span>January</span> &middot; <span>February 2026</span> &middot; <span>Solo project</span>
+<span>Janvier</span> &middot; <span>Février 2026</span> &middot; <span>Projet solo</span>
 </div>
 </header>
 
@@ -120,14 +124,14 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- 01 ORIGIN -->
 <div class="content-section reveal">
-<div class="content-label">01 &middot; Origin</div>
-<h2 class="content-heading">Born at a hackathon, built in a week</h2>
-<p>PAACT was born at Innov Hack Paris, January 2026. Nicolas Philippe (Nick0) and his team of four won first place among 150 participants in a 10-hour nonstop hackathon. First hackathon he ever entered. The concept was too good to leave as a prototype, so he went home and built the full iOS app in seven days.</p>
-<p>The core insight: people fail their goals because quitting is free. There are no real consequences. What if giving up actually cost you money?</p>
+<div class="content-label">01 &middot; Origine</div>
+<h2 class="content-heading">Né dans un hackathon, construit en une semaine</h2>
+<p>PAACT est né à Innov Hack Paris, en janvier 2026. Nicolas Philippe (Nick0) et son équipe de quatre ont remporté la première place parmi 150 participants lors d'un hackathon de 10 heures non-stop. Son tout premier hackathon. Le concept était trop bon pour rester un prototype, alors il est rentré chez lui et a construit l'app iOS complète en sept jours.</p>
+<p>L'idée de départ : les gens échouent parce qu'abandonner ne coûte rien. Aucune vraie conséquence. Et si renoncer vous coûtait vraiment de l'argent ?</p>
 
 <div class="metrics-row">
 <div class="metric-card">
-<div class="metric-val">1st</div>
+<div class="metric-val">1re</div>
 <div class="metric-label">Place, Innov Hack</div>
 </div>
 <div class="metric-card">
@@ -136,50 +140,50 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 </div>
 <div class="metric-card">
 <div class="metric-val">7</div>
-<div class="metric-label">Days to ship</div>
+<div class="metric-label">Jours pour livrer</div>
 </div>
 </div>
 </div>
 
 <!-- 02 THE PROBLEM -->
 <div class="content-section reveal">
-<div class="content-label">02 &middot; The problem</div>
-<h2 class="content-heading">Quitting is free. That's the problem.</h2>
-<p>New Year's resolutions have a <strong>9% success rate</strong>. Gym memberships spike in January and flatline by March. People set goals, feel motivated for a week, then quietly abandon them. The issue isn't willpower or motivation. It's that there's no penalty for quitting.</p>
-<p>You can drop a goal at any time and nothing happens. No one notices, no one cares, no money lost. PAACT fixes that by making quitting expensive.</p>
+<div class="content-label">02 &middot; Le problème</div>
+<h2 class="content-heading">Abandonner ne coûte rien. C'est ça, le problème.</h2>
+<p>Les résolutions du Nouvel An ont un <strong>taux de réussite de 9 %</strong>. Les abonnements en salle de sport explosent en janvier et retombent dès mars. Les gens se fixent des objectifs, restent motivés une semaine, puis les abandonnent en silence. Le problème n'est ni la volonté ni la motivation. C'est qu'abandonner n'entraîne aucune pénalité.</p>
+<p>Vous pouvez lâcher un objectif à tout moment, il ne se passe rien. Personne ne le remarque, personne ne s'en soucie, pas un euro perdu. PAACT corrige ça en rendant l'abandon coûteux.</p>
 </div>
 
 <!-- 03 HOW IT WORKS -->
 <div class="content-section reveal">
-<div class="content-label">03 &middot; How it works</div>
-<h2 class="content-heading">Commitment contracts backed by real money</h2>
-<p>You set a goal, stake real money on it, and pick a deadline. Hit the goal, keep your money. Fail, you lose it. No extensions, no excuses.</p>
-<p>The psychology behind it is <strong>loss aversion</strong>. People are roughly twice as motivated to avoid losing something as they are to gain something of equal value. Daniel Kahneman and Amos Tversky proved this in 1979 with Prospect Theory. PAACT turns that cognitive bias into a productivity tool. Instead of fighting human nature, it weaponizes it.</p>
-<p>Research from Yale and the University of Pennsylvania has shown that commitment contracts increase goal completion rates by <strong>2-3x</strong> compared to simple intention-setting.</p>
+<div class="content-label">03 &middot; Comment ça marche</div>
+<h2 class="content-heading">Des contrats d'engagement adossés à de l'argent réel</h2>
+<p>Vous fixez un objectif, vous misez de l'argent réel dessus et vous choisissez une échéance. Objectif atteint, vous gardez votre argent. Échec, vous le perdez. Pas de délai supplémentaire, pas d'excuses.</p>
+<p>La psychologie derrière, c'est <strong>l'aversion à la perte</strong>. Les gens sont environ deux fois plus motivés pour éviter de perdre quelque chose que pour gagner l'équivalent. Daniel Kahneman et Amos Tversky l'ont prouvé en 1979 avec la théorie des perspectives. PAACT transforme ce biais cognitif en outil de productivité. Au lieu de lutter contre la nature humaine, il s'en fait une arme.</p>
+<p>Des recherches de Yale et de l'université de Pennsylvanie ont montré que les contrats d'engagement multiplient par <strong>2 à 3</strong> le taux d'atteinte des objectifs par rapport à une simple déclaration d'intention.</p>
 </div>
 
 <div class="divider"></div>
 
 <!-- 04 FEATURES -->
 <div class="content-section reveal">
-<div class="content-label">04 &middot; Features</div>
-<h2 class="content-heading">One loop, no gimmicks</h2>
+<div class="content-label">04 &middot; Fonctionnalités</div>
+<h2 class="content-heading">Une seule boucle, zéro gadget</h2>
 <ul class="features-list">
-<li><strong>Goal creation.</strong> Set clear, measurable goals with specific deadlines. No vague intentions. "Lose 5kg by March 15" not "get in shape."</li>
-<li><strong>Financial stakes.</strong> Commit real money to each goal. You choose the amount. Could be 5 euros, could be 500. The stakes are real and the amount is locked.</li>
-<li><strong>Progress tracking.</strong> Visual progress indicators so you always know where you stand relative to your deadline. Clean graphs, no gamification gimmicks.</li>
-<li><strong>Smart notifications.</strong> Automated reminders as your deadline approaches. Gentle at first, increasingly urgent as time runs out.</li>
-<li><strong>Minimal interface.</strong> Every screen stripped to essentials. Black and white. Your goals, your money, your deadline. Nothing else.</li>
+<li><strong>Création d'objectifs.</strong> Des objectifs clairs et mesurables, avec des échéances précises. Pas d'intentions vagues. « Perdre 5 kg d'ici le 15 mars », pas « me remettre en forme ».</li>
+<li><strong>Mises financières.</strong> Engagez de l'argent réel sur chaque objectif. Vous choisissez le montant. 5 euros ou 500. La mise est réelle et le montant est bloqué.</li>
+<li><strong>Suivi de progression.</strong> Des indicateurs visuels pour toujours savoir où vous en êtes par rapport à votre échéance. Des graphiques épurés, pas de gadgets de gamification.</li>
+<li><strong>Notifications intelligentes.</strong> Des rappels automatiques à l'approche de l'échéance. Doux au début, de plus en plus pressants quand le temps file.</li>
+<li><strong>Interface minimale.</strong> Chaque écran réduit à l'essentiel. Noir et blanc. Vos objectifs, votre argent, votre échéance. Rien d'autre.</li>
 </ul>
 </div>
 
 <!-- 05 HOW IT WAS BUILT -->
 <div class="content-section reveal">
-<div class="content-label">05 &middot; How it was built</div>
-<h2 class="content-heading">Zero Swift experience to App Store in seven days</h2>
-<p>Nick0 had never written a single line of Swift before this project. Zero iOS experience. Picked up Swift, learned SwiftUI's declarative paradigm, understood Core Data for local persistence, and shipped a complete, polished iOS app in seven days.</p>
-<p>All design done from scratch. No templates, no Figma kits, no UI libraries. Every screen, every interaction, every micro-animation designed and built by one person. The information architecture was planned on paper, then translated directly into SwiftUI views.</p>
-<p>Data stays entirely on device using Core Data. No server, no account creation, no cloud sync. Your goals and your money commitments are private by default.</p>
+<div class="content-label">05 &middot; Construction</div>
+<h2 class="content-heading">De zéro expérience Swift à l'App Store en sept jours</h2>
+<p>Nick0 n'avait jamais écrit une seule ligne de Swift avant ce projet. Aucune expérience iOS. Il a appris Swift, assimilé le paradigme déclaratif de SwiftUI, compris Core Data pour la persistance locale, et livré une app iOS complète et soignée en sept jours.</p>
+<p>Tout le design a été fait de zéro. Pas de templates, pas de kits Figma, pas de bibliothèques UI. Chaque écran, chaque interaction, chaque micro-animation conçus et construits par une seule personne. L'architecture de l'information a été posée sur papier, puis traduite directement en vues SwiftUI.</p>
+<p>Les données restent entièrement sur l'appareil grâce à Core Data. Pas de serveur, pas de création de compte, pas de synchronisation cloud. Vos objectifs et vos engagements financiers sont privés par défaut.</p>
 
 <div class="stack-row">
 <span class="stack-tag">Swift</span>
@@ -191,13 +195,13 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- 06 WHAT IT PROVED -->
 <div class="content-section reveal">
-<div class="content-label">06 &middot; What it proved</div>
-<h2 class="content-heading">Speed, taste, and deliberate constraint</h2>
-<p>Zero knowledge of a language to a complete App Store app in seven days. New language, new framework, new platform, new paradigm (declarative UI). Solo.</p>
-<p>The feature set is deliberately constrained. One loop: create goal, stake money, track, resolve. No social features, no leaderboards, no streaks. Constraint is a design choice, not a limitation.</p>
+<div class="content-label">06 &middot; Ce que ça a prouvé</div>
+<h2 class="content-heading">Vitesse, goût et contrainte délibérée</h2>
+<p>D'une connaissance nulle d'un langage à une app complète sur l'App Store en sept jours. Nouveau langage, nouveau framework, nouvelle plateforme, nouveau paradigme (UI déclarative). En solo.</p>
+<p>Le périmètre fonctionnel est volontairement restreint. Une seule boucle : créer un objectif, miser de l'argent, suivre, conclure. Pas de fonctions sociales, pas de classements, pas de séries. La contrainte est un choix de design, pas une limite.</p>
 
 <div class="insight">
-<p>Hackathon prototype to App Store in seven days. The speed matters less than the taste: knowing exactly what to build and what to leave out.</p>
+<p>Du prototype de hackathon à l'App Store en sept jours. La vitesse compte moins que le goût : savoir exactement quoi construire et quoi laisser de côté.</p>
 </div>
 </div>
 
@@ -205,13 +209,13 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- 07 LINKS -->
 <div class="content-section reveal">
-<div class="content-label">07 &middot; Links</div>
-<p>PAACT is live. The app does one thing and does it well.</p>
+<div class="content-label">07 &middot; Liens</div>
+<p>PAACT est en ligne. L'app fait une seule chose et la fait bien.</p>
 <div class="project-links">
 <a href="https://paact.app" target="_blank" rel="noopener" class="project-link">paact.app &rarr;</a>
-<a href="/" class="project-link">&larr; Back to portfolio</a>
+<a href="/" class="project-link">&larr; Retour au portfolio</a>
 </div>
-<div><span class="status-badge">Completed</span></div>
+<div><span class="status-badge">Terminé</span></div>
 </div>
 
 </div>

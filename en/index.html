@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer</title>
+<meta name="description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
+<meta property="og:title" content="Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer">
+<meta property="og:description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.nick0.xyz">
+<meta property="og:image" content="https://www.nick0.xyz/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nicolas Philippe, freelance Python, Django and AI developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer">
+<meta name="twitter:description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
+<meta name="twitter:image" content="https://www.nick0.xyz/og-image.png">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.nick0.xyz/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nicolas Philippe",
+  "alternateName": "Nick Halton",
+  "jobTitle": "Freelance Python, Django and AI developer",
+  "url": "https://www.nick0.xyz",
+  "email": "mailto:nick0@20n.dev",
+  "address": {"@type": "PostalAddress", "addressLocality": "Strasbourg", "addressCountry": "FR"},
+  "sameAs": ["https://github.com/Nick0-ai", "https://linkedin.com/in/nick0-", "https://x.com/Nick0_xyz", "https://20n.dev"]
+}
+</script>
+<style>
+:root{
+  --bg:#f5f3ef;--white:#fff;--text:#1a1a1a;--dim:#555;--muted:#999;
+  --line:#ddd5cc;--line2:#e8e3db;
+  --serif:'Instrument Serif',Georgia,serif;
+  --mono:'DM Mono',monospace;
+  --sans:'Inter',-apple-system,sans-serif;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.7;overflow-x:hidden}
+::selection{background:var(--text);color:var(--bg)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* grain */
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.018;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.w{max-width:1060px;width:88%;margin:0 auto}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 0;transition:background .3s,backdrop-filter .3s}
+nav.s{background:rgba(245,243,239,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+nav .w{display:flex;align-items:center;justify-content:space-between}
+.nl{font-family:var(--serif);font-size:20px}
+.nr{display:flex;gap:24px;align-items:center}
+.nr a{font-family:var(--mono);font-size:12px;color:var(--dim);transition:color .15s}
+.nr a:hover{color:var(--text)}
+.nr .cta{padding:7px 18px;border:1px solid var(--text);transition:background .15s,color .15s}
+.nr .cta:hover{background:var(--text);color:var(--bg)!important}
+.lang{display:flex;gap:10px;align-items:center;margin-right:6px}
+.lang .fl{font-size:17px;line-height:1;opacity:.35;transition:opacity .15s}
+.lang .fl.on,.lang .fl:hover{opacity:1}
+
+/* ===================== HERO ===================== */
+.hero{padding:170px 0 90px}
+.hero .w{display:flex;align-items:center;justify-content:space-between;gap:clamp(40px,6vw,80px)}
+.hero-text{flex:1;min-width:0}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(48px,8.5vw,100px);
+  font-weight:400;line-height:.92;
+  letter-spacing:-.04em;
+  margin-bottom:14px;
+}
+.hero-alias{
+  font-family:var(--mono);font-size:15px;
+  color:var(--dim);letter-spacing:.05em;
+  margin-bottom:30px;
+}
+.hero-sub{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(22px,3vw,34px);
+  color:var(--dim);line-height:1.3;
+  margin-bottom:18px;
+}
+.hero-desc{
+  font-size:15px;color:var(--dim);line-height:1.8;
+  max-width:520px;
+}
+.hero-ctas{display:flex;gap:34px;margin:34px 0 26px;align-items:baseline;flex-wrap:wrap}
+.hlink{font-family:var(--mono);font-size:14px;font-weight:500;border-bottom:1px solid var(--text);padding-bottom:2px;transition:letter-spacing .4s var(--ease),opacity .3s}
+.hlink:hover{letter-spacing:.06em;opacity:.7}
+.hlink-s{color:var(--dim);border-bottom-color:var(--line)}
+.hlink-s:hover{color:var(--text)}
+.hero-right{display:flex;flex-direction:column;align-items:center;gap:28px;flex-shrink:0;width:300px}
+.hero-photo{width:100%;filter:grayscale(100%) contrast(1.05);transition:filter .7s var(--ease)}
+.hero-photo:hover{filter:grayscale(0%) contrast(1.05)}
+.hero-links{display:flex;flex-direction:row;gap:32px;align-items:center}
+.hero-links a{display:flex;align-items:center;justify-content:center;transition:opacity .3s var(--ease)}
+.hero-links a:hover{opacity:.5}
+.hero-links a svg{width:36px;height:36px;fill:var(--text)}
+.hero-links a .ico-20n{display:block;width:44px;height:44px;position:relative;top:4px}
+
+/* ===================== SERVICES ===================== */
+.sv{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.sv h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;margin-bottom:48px}
+.sv-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2)}
+.sv-item{background:var(--white);padding:34px;transition:background .4s var(--ease)}
+.sv-item:hover{background:var(--bg)}
+.sv-item h3{font-family:var(--serif);font-size:23px;font-weight:400;margin-bottom:10px}
+.sv-item p{font-size:14px;color:var(--dim);line-height:1.8}
+
+/* ===================== 20n BAND ===================== */
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0}
+.band-grid{display:flex;align-items:center;justify-content:space-between;gap:48px}
+.band-content{flex:1;min-width:0}
+.band-head{margin-bottom:24px}
+.band-name{font-family:var(--serif);font-size:clamp(30px,4.5vw,46px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.band-body{font-size:15px;color:var(--dim);line-height:1.85;max-width:640px;margin-bottom:28px}
+.band-foot{margin-top:0}
+.band-viz{flex-shrink:0;width:180px}
+.band-viz img{width:100%;mix-blend-mode:multiply;opacity:.8;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.arr{font-family:var(--mono);font-size:13px;font-weight:500;display:inline-block;transition:transform .15s}
+.arr:hover{transform:translateX(4px)}
+
+/* ===================== CONTACT ===================== */
+.ct{padding:96px 0 72px;text-align:center}
+.ct h2{font-family:var(--serif);font-style:italic;font-size:clamp(32px,5vw,56px);font-weight:400;margin-bottom:16px}
+.ct>div>p{font-size:15px;color:var(--dim);line-height:1.75;max-width:520px;margin:0 auto 24px}
+.ce{font-family:var(--mono);font-size:16px;font-weight:500;display:inline-block;border-bottom:1px solid var(--text);padding-bottom:1px;margin-bottom:24px;transition:opacity .15s}
+.ce:hover{opacity:.5}
+.cl{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.cl a{font-family:var(--mono);font-size:12px;color:var(--muted);transition:color .15s}
+.cl a:hover{color:var(--text)}
+.ct-alt{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:32px}
+
+/* ===================== PROJECTS ===================== */
+.projects{padding:80px 0 60px}
+.projects>div>h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;margin-bottom:48px}
+.pj{padding:32px 0;border-top:1px solid var(--line2)}
+.pj:last-child{border-bottom:1px solid var(--line2)}
+.pj-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px;flex-wrap:wrap}
+.pj-name{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:400;line-height:1.1}
+.pj-date{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.03em;white-space:nowrap}
+.pj-desc{font-size:15px;color:var(--dim);line-height:1.8;max-width:720px}
+.pj-link{margin-top:8px}
+.pj-feat{background:var(--white);border:1px solid var(--line);padding:38px;margin-bottom:8px}
+.pj-feat:last-child{border-bottom:1px solid var(--line)}
+.pj-feat .pj-name{font-size:clamp(24px,3.4vw,36px)}
+.pj-tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:inline-block;margin-bottom:14px}
+.pj-tag::before{content:'●';font-size:7px;vertical-align:2px;margin-right:8px}
+.pj-sub{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:52px 0 10px}
+
+/* ===================== TIMELINE ===================== */
+.tl{padding:80px 0}
+.tl-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,5vw,64px)}
+.tl-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;position:sticky;top:90px}
+.ti{padding:18px 0;border-bottom:1px solid var(--line2)}
+.ti:first-child{border-top:1px solid var(--line2)}
+.ti-yr{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.03em;margin-bottom:3px;text-transform:uppercase}
+.ti h4{font-family:var(--serif);font-size:18px;font-weight:400;margin-bottom:2px}
+.ti p{font-size:14px;color:var(--dim);line-height:1.7}
+
+/* ===================== STACK BAND ===================== */
+.sb{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0}
+.sb .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px)}
+.sc h3{font-family:var(--serif);font-size:22px;font-weight:400;margin-bottom:24px}
+.sg{margin-bottom:18px}
+.sg-l{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sg-t{display:flex;flex-wrap:wrap;gap:5px}
+.st{font-family:var(--mono);font-size:11px;padding:5px 12px;border:1px solid var(--line);color:var(--dim);transition:border-color .15s,color .15s}
+.st:hover{border-color:var(--text);color:var(--text)}
+
+/* ===================== FOUNDATIONS ===================== */
+.fnd{padding:64px 0 72px;background:var(--white);border-top:1px solid var(--line)}
+.fnd h3{font-family:var(--serif);font-size:22px;font-weight:400;margin-bottom:4px}
+.fnd-intro{font-size:14px;color:var(--muted);margin-bottom:24px}
+.fnd-list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;border-top:1px solid var(--line2)}
+.rf{display:block;padding:12px 0;border-bottom:1px solid var(--line2);transition:padding-left .3s cubic-bezier(.19,1,.22,1)}
+.rf:hover{padding-left:8px}
+.rf h4{font-size:14px;font-weight:500;margin-bottom:1px;transition:color .2s}
+.rf:hover h4{color:var(--text)}
+.rf span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* ===================== STATEMENT ===================== */
+.stmt{padding:100px 0;text-align:center}
+.stmt blockquote{font-family:var(--serif);font-size:clamp(20px,3.2vw,36px);line-height:1.35;max-width:720px;margin:0 auto;font-weight:400}
+.stmt .at{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:16px}
+
+footer{border-top:1px solid var(--line);padding:24px 0}
+footer .w{display:flex;justify-content:space-between}
+footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}
+.rv.v{opacity:1;transform:translateY(0)}
+
+/* ===================== RESPONSIVE ===================== */
+@media(max-width:768px){
+  .sv-grid{grid-template-columns:1fr}
+  .band-viz{display:none}
+  .hero-right{width:230px}
+  .pj-top{flex-direction:column;gap:2px}
+  .pj-feat{padding:26px}
+  .tl-grid{grid-template-columns:1fr}
+  .tl-title{position:static;margin-bottom:24px}
+  .sb .w{grid-template-columns:1fr}
+  .fnd-list{grid-template-columns:1fr}
+  .ct h2,.ct>div>p{text-align:center}
+  .ct>div>p{margin-left:auto;margin-right:auto}
+  .ce{display:block;text-align:center}
+  .cl{justify-content:center}
+  .ct-alt{text-align:center}
+}
+@media(max-width:480px){
+  .w{width:84%}
+  .nr a:not(.cta):not(.fl){display:none}
+  .hero{padding:140px 0 60px}
+  .hero .w{flex-direction:column;align-items:flex-start}
+  .hero-right{width:100%;max-width:280px;margin:24px auto 0}
+}
+
+/* ===================== ANIMATIONS ===================== */
+/* ease curve used everywhere */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+
+/* --- GLOBAL REVEAL --- */
+/* override base .rv with richer transition */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease);filter:blur(4px)}
+.rv.v{opacity:1;transform:translateY(0);filter:blur(0)}
+
+/* --- HERO --- stagger with blur dissolve */
+.hero .w.rv{opacity:1!important;transform:none!important;filter:none!important}
+.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-ctas,.hero .hero-right{
+  opacity:0;transform:translateY(50px);filter:blur(6px);
+  animation:heroIn 1s var(--ease) forwards;
+}
+.hero h1{animation-delay:.05s}
+.hero .hero-alias{animation-delay:.15s}
+.hero .hero-sub{animation-delay:.25s}
+.hero .hero-desc{animation-delay:.35s}
+.hero .hero-ctas{animation-delay:.45s}
+.hero .hero-right{animation-delay:.55s}
+@keyframes heroIn{to{opacity:1;transform:translateY(0);filter:blur(0)}}
+
+/* --- TEXT CLIP REVEAL --- for large headings entering viewport */
+.clip-reveal{overflow:hidden;display:block}
+.clip-inner{display:block;transform:translateY(110%);transition:transform .7s var(--ease)}
+.rv.v .clip-inner,.clip-reveal.v .clip-inner{transform:translateY(0)}
+
+/* --- NAV --- */
+nav{border-bottom:1px solid transparent;transition:background .5s var(--ease),backdrop-filter .5s,border-color .5s var(--ease)}
+nav.s{border-bottom-color:var(--line)}
+
+/* --- BAND "20n" --- slide up from behind mask */
+.band-name{overflow:hidden;display:block}
+.band-name-text{display:block;transform:translateY(100%);opacity:0;transition:transform .8s var(--ease),opacity .8s var(--ease)}
+.band-head.rv.v .band-name-text{transform:translateY(0);opacity:1}
+
+/* --- PROJECT ROWS --- hover: arrow nudge + name shift */
+.pj{position:relative;transition:background .4s var(--ease)}
+.pj::after{content:'';position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--text);transition:width .5s var(--ease)}
+.pj:hover::after{width:100%}
+.pj .pj-name{transition:transform .4s var(--ease),letter-spacing .4s var(--ease)}
+.pj:hover .pj-name{transform:translateX(6px);letter-spacing:-.02em}
+.pj .pj-desc{transition:color .4s var(--ease)}
+.pj:hover .pj-desc{color:var(--text)}
+.pj .arr{transition:transform .4s var(--ease)}
+.pj:hover .arr{transform:translateX(6px)}
+.pj-feat::after{display:none}
+.pj-feat:hover .pj-name{transform:none;letter-spacing:0}
+
+/* --- LINKS --- underline grows from left */
+.arr{position:relative}
+.arr::before{content:'';position:absolute;left:0;bottom:-2px;width:0;height:1px;background:currentColor;transition:width .4s var(--ease)}
+.arr:hover::before{width:100%}
+
+.cl a{position:relative}
+.cl a::after{content:'';position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--text);transition:width .4s var(--ease)}
+.cl a:hover::after{width:100%}
+
+/* --- EMAIL --- */
+.ce{transition:letter-spacing .4s var(--ease),opacity .3s}
+.ce:hover{letter-spacing:.06em;opacity:.7}
+
+/* --- TIMELINE --- reveal individually */
+.ti{opacity:0;transform:translateX(-20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.ti.ti-v{opacity:1;transform:translateX(0)}
+.ti h4{transition:color .3s}
+.ti:hover h4{color:var(--muted)}
+
+/* --- STACK TAGS --- press effect */
+.st{transition:all .25s var(--ease);cursor:default}
+.st:hover{background:var(--text);color:var(--bg);border-color:var(--text);transform:translateY(-1px)}
+
+/* --- FOUNDATIONS --- arrow hint on hover */
+.rf{transition:padding-left .4s var(--ease),background .4s}
+.rf:hover{padding-left:12px;background:rgba(0,0,0,.015)}
+.rf h4{transition:color .3s}
+.rf:hover h4{color:var(--text)}
+.rf span{transition:color .3s}
+.rf:hover span{color:var(--dim)}
+
+/* --- STATEMENT --- slow cinematic reveal */
+.stmt .rv{transition-duration:1.4s;transition-timing-function:var(--ease)}
+.stmt blockquote{position:relative}
+.stmt blockquote::before{content:'';position:absolute;left:50%;top:-20px;width:40px;height:1px;background:var(--line);transform:translateX(-50%);opacity:0;transition:opacity 1s .3s var(--ease)}
+.rv.v .stmt blockquote::before,.stmt .rv.v blockquote::before{opacity:1}
+
+/* --- CTA BUTTON --- */
+.nr .cta{transition:all .3s var(--ease)}
+.nr .cta:hover{background:var(--text);color:var(--bg)!important;transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,.1)}
+
+/* --- STAGGER PROJECT REVEALS --- */
+.pj.rv:nth-child(2){transition-delay:.06s}
+.pj.rv:nth-child(3){transition-delay:.12s}
+.pj.rv:nth-child(4){transition-delay:.18s}
+.pj.rv:nth-child(5){transition-delay:.24s}
+.pj.rv:nth-child(6){transition-delay:.3s}
+.pj.rv:nth-child(7){transition-delay:.36s}
+
+/* --- SCROLL PROGRESS --- thin line at very top */
+.scroll-bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--text);z-index:200;pointer-events:none;transition:none}
+
+/* ===================== REDUCED MOTION ===================== */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important}
+  .rv,.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-ctas,.hero .hero-right,.ti,.band-name-text,.clip-inner{opacity:1!important;transform:none!important;filter:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="scroll-bar" aria-hidden="true"></div>
+<nav><div class="w"><a href="#" class="nl">Nicolas Philippe</a><div class="nr"><span class="lang"><a href="/" class="fl" aria-label="Français" lang="fr">🇫🇷</a><a href="/en/" class="fl on" aria-label="English" lang="en">🇬🇧</a></span><a href="#services">Services</a><a href="#missions">Work</a><a href="#contact" class="cta">Contact me</a></div></div></nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="w rv">
+    <div class="hero-text">
+      <h1>Nicolas Philippe</h1>
+      <div class="hero-alias">Nick Halton online</div>
+      <div class="hero-sub">Freelance Python, Django and AI developer.</div>
+      <p class="hero-desc">I design and ship production systems, from back-end to AI agents. Available now, fully remote.</p>
+      <div class="hero-ctas">
+        <a href="mailto:nick0@20n.dev" class="hlink">Contact me &rarr;</a>
+        <a href="#services" class="hlink hlink-s">See my services &darr;</a>
+      </div>
+    </div>
+    <div class="hero-right">
+    <img src="/nick0.jpeg" alt="Nicolas Philippe" class="hero-photo">
+    <div class="hero-links">
+      <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 00-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 011.84 1.24 2.56 2.56 0 003.5 1 2.56 2.56 0 01.76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 011.24-3.22 4.3 4.3 0 01.12-3.18s1-.32 3.3 1.23a11.38 11.38 0 016 0c2.28-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 01.12 3.18 4.64 4.64 0 011.23 3.22c0 4.61-2.8 5.63-5.48 5.92a2.86 2.86 0 01.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0012 .3"/></svg></a>
+      <a href="https://x.com/Nick0_xyz" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.74 3.74 0 013.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11-.01-4.13 2.06 2.06 0 01.01 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 000 1.73v20.54A1.75 1.75 0 001.77 24h20.45A1.76 1.76 0 0024 22.27V1.73A1.76 1.76 0 0022.22 0z"/></svg></a>
+      <a href="https://20n.dev" target="_blank" rel="noopener" aria-label="20n"><img src="/20n-logo.png" alt="20n" class="ico-20n"></a>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sv" id="services">
+  <div class="w">
+    <h2 class="rv clip-reveal"><span class="clip-inner">Services</span></h2>
+    <div class="sv-grid rv">
+      <div class="sv-item">
+        <h3>Python back-end</h3>
+        <p>REST APIs with Django and FastAPI, PostgreSQL, architecture, tests and deployment to production. I also take over existing codebases to make them reliable and move them forward.</p>
+      </div>
+      <div class="sv-item">
+        <h3>AI integration and LLM agents</h3>
+        <p>I build AI directly into your products and your processes. Autonomous agents with the Claude and OpenAI APIs, RAG on your data, tool use, guardrails and production rollout.</p>
+      </div>
+      <div class="sv-item">
+        <h3>Automations</h3>
+        <p>I connect your tools together through APIs and webhooks. Data flows, CRM, scraping, business workflows. What takes you hours every week can run on its own.</p>
+      </div>
+      <div class="sv-item">
+        <h3>Full stack and mobile</h3>
+        <p>React and TypeScript interfaces, iOS apps in Swift and SwiftUI. From mockup to the App Store.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIGHT NOW -->
+<section class="projects" id="missions">
+  <div class="w">
+    <h2 class="rv clip-reveal"><span class="clip-inner">Right now</span></h2>
+
+    <div class="pj pj-feat rv">
+      <div class="pj-tag">Ongoing mission</div>
+      <div class="pj-top"><span class="pj-name">Production CRM for DATA MARKET</span><span class="pj-date">2026 &middot; ongoing</span></div>
+      <p class="pj-desc">Development and maintenance of a Django CRM in production for a repeat client. REST API with Django REST Framework, PostgreSQL, MeiliSearch search engine, webhook integrations, CI/CD on DigitalOcean. Working on an existing codebase with tickets and code review.</p>
+    </div>
+
+    <div class="pj-sub rv">Shipped projects</div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Friday</span><span class="pj-date">2025 &middot; 2026</span></div>
+      <p class="pj-desc">An autonomous AI agent on macOS. Screen perception through an 82-million-parameter vision model I trained myself, 46&nbsp;ms local inference, keyboard and mouse control. It opened applications, wrote emails and switched between tools on its own, with no cloud. Proof that I can design, train and ship a complete AI system, from the model to the interface.</p>
+      <div class="pj-link"><a href="/en/friday" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">PAACT</span><span class="pj-date">2026</span></div>
+      <p class="pj-desc">First place at Innov Hack Paris out of 150 participants, at my first hackathon. Back home, I designed and published the full iOS app in seven days, learning Swift and SwiftUI along the way. My execution speed, measured.</p>
+      <div class="pj-link"><a href="/en/paact" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Wattless + Eve</span><span class="pj-date">2026 &middot; Hack'Europe</span></div>
+      <p class="pj-desc">Built during Hack'Europe at Paris-Saclay, one of the largest student hackathons in Europe. Wattless tracked GPU spend and carbon emissions across several cloud providers. Eve, built on top of it, turned a natural-language description into a deployed, monitored AI model. I handled the front-end and the back-end with William Miserolle.</p>
+      <div class="pj-link"><a href="/en/wattless" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">GlowGum</span><span class="pj-date">2025</span></div>
+      <p class="pj-desc">An e-commerce brand built alone: suppliers, packaging, online store, and 12,000 TikTok followers in fifteen days without ads. Proof that I understand my clients' business, not just their code.</p>
+      <div class="pj-link"><a href="/en/glowgum" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Web freelancing</span><span class="pj-date">since 2022</span></div>
+      <p class="pj-desc">My first clients at 16, knocking on the doors of local businesses in my region. Prospecting, negotiating, designing, delivering. Freelancing is not new to me, it is where I come from.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 20n -->
+<section class="band">
+  <div class="w">
+    <div class="band-grid">
+      <div class="band-content">
+        <div class="band-head rv">
+          <div class="band-name"><span class="band-name-text">20n, my research lab</span></div>
+        </div>
+        <p class="band-body rv">Alongside my client work, I run 20n, a personal research project in robotics: a motor control architecture inspired by neuroscience, tested in simulation on several robot morphologies in MuJoCo. It is my most demanding training ground: physics simulation, PyTorch, experiment pipelines, scientific rigour. Everything I learn there feeds into the work I ship for my clients.</p>
+        <div class="band-foot rv"><a href="/en/20n" class="arr">Read more &rarr;</a></div>
+      </div>
+      <div class="band-viz rv"><img src="/brain-ascii.gif" alt="Visualization" draggable="false" oncontextmenu="return false"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BACKSTORY -->
+<section class="tl">
+  <div class="w">
+    <div class="tl-grid">
+      <h2 class="tl-title rv">Backstory</h2>
+      <div class="rv">
+        <div class="ti"><div class="ti-yr">2012 &middot; 2024</div><h4>Competitive swimming</h4><p>Twelve years in the pool, since I was six. Waking up before dawn, cold water, the discipline of showing up every day.</p></div>
+        <div class="ti"><div class="ti-yr">2020</div><h4>First lines of code</h4><p>I started programming at fourteen, during Covid. Alone with a laptop, I learned Python by building trading bots. The obsession never left.</p></div>
+        <div class="ti"><div class="ti-yr">2022</div><h4>First web clients</h4><p>At sixteen, still in high school, I knocked on the doors of local businesses in my region to sell them websites. Prospecting, negotiating, designing, delivering.</p></div>
+        <div class="ti"><div class="ti-yr">2025</div><h4>Dropping out</h4><p>I stopped my studies at nineteen to go all in on code and research. That same year, my work earned me an invitation to a Y Combinator startup's hacker house and to Stripe Sessions.</p></div>
+        <div class="ti"><div class="ti-yr">Today</div><h4>Full-time freelance</h4><p>I am twenty. I ship freelance work full time and keep my research going with 20n. The rest I learn along the way.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="sb">
+  <div class="w">
+    <div class="sc rv">
+      <h3>Stack</h3>
+      <div class="sg"><div class="sg-l">Back-end</div><div class="sg-t"><span class="st">Python</span><span class="st">Django</span><span class="st">FastAPI</span><span class="st">PostgreSQL</span><span class="st">REST API</span><span class="st">Data pipelines</span></div></div>
+      <div class="sg"><div class="sg-l">AI</div><div class="sg-t"><span class="st">PyTorch</span><span class="st">LLMs and agents</span><span class="st">Computer vision</span><span class="st">MuJoCo</span></div></div>
+    </div>
+    <div class="sc rv">
+      <h3>&nbsp;</h3>
+      <div class="sg"><div class="sg-l">Web and mobile</div><div class="sg-t"><span class="st">React</span><span class="st">Next.js</span><span class="st">TypeScript</span><span class="st">Swift</span><span class="st">SwiftUI</span></div></div>
+      <div class="sg"><div class="sg-l">Infra</div><div class="sg-t"><span class="st">Docker</span><span class="st">CI/CD</span><span class="st">Linux</span><span class="st">Git</span><span class="st">AWS</span><span class="st">GCP</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="stmt">
+  <div class="w rv">
+    <blockquote>I taught myself everything. I am twenty and I know exactly what I want to spend my life working on.</blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="ct" id="contact">
+  <div class="w rv">
+    <h2>Something to ship?</h2>
+    <p>Tell me what you need in a few lines. I reply fast and I will tell you honestly whether I am the right fit for the job. I work from Strasbourg, fully remote, at a day rate of &euro;450.</p>
+    <a href="mailto:nick0@20n.dev" class="ce">nick0@20n.dev</a>
+    <div class="cl">
+      <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="ct-alt">Researcher, builder or simply curious about 20n? Write to me too.</p>
+  </div>
+</section>
+
+<!-- FOUNDATIONS -->
+<section class="fnd">
+  <div class="w rv">
+    <h3>Foundations</h3>
+    <p class="fnd-intro">The research that guides my work.</p>
+    <div class="fnd-list">
+      <a href="https://doi.org/10.1038/nrn2787" target="_blank" rel="noopener" class="rf"><h4>Friston, K. (2010)</h4><span>The free-energy principle: a unified brain theory? &middot; Nature Reviews Neuroscience</span></a>
+      <a href="https://doi.org/10.1162/NECO_a_00912" target="_blank" rel="noopener" class="rf"><h4>Friston, K. et al. (2017)</h4><span>Active Inference: A Process Theory &middot; Neural Computation</span></a>
+      <a href="https://mitpress.mit.edu/9780262045353/" target="_blank" rel="noopener" class="rf"><h4>Parr, Pezzulo &amp; Friston (2022)</h4><span>Active Inference: The Free Energy Principle in Mind, Brain, and Behavior &middot; MIT Press</span></a>
+      <a href="https://doi.org/10.1016/j.jmp.2020.102447" target="_blank" rel="noopener" class="rf"><h4>Da Costa, L. et al. (2020)</h4><span>Active inference on discrete state-spaces: a synthesis &middot; Journal of Mathematical Psychology</span></a>
+      <a href="https://doi.org/10.1038/4580" target="_blank" rel="noopener" class="rf"><h4>Rao, R. P. &amp; Ballard, D. H. (1999)</h4><span>Predictive coding in the visual cortex &middot; Nature Neuroscience</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="w"><span>Nicolas Philippe &copy; 2026</span><span>Strasbourg, France &middot; fully remote</span></div></footer>
+
+<script>
+(function(){
+  const reduced=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  /* --- Nav scroll --- */
+  const nav=document.querySelector('nav');
+  window.addEventListener('scroll',()=>{nav.classList.toggle('s',scrollY>40)},{passive:true});
+
+  /* --- Hero animates on load via CSS keyframes, no observer needed --- */
+  /* The .hero .w.rv is overridden to opacity:1 so the children animate themselves */
+
+  /* --- Scroll reveal for everything EXCEPT hero --- */
+  /* We delay observer creation so elements in viewport on load stay hidden */
+  /* Only the hero (CSS animation) shows immediately */
+  const allRv=document.querySelectorAll('.rv');
+  const heroRv=document.querySelector('.hero .rv');
+
+  /* Force-reveal the hero wrapper immediately (its children animate via CSS) */
+  if(heroRv)heroRv.classList.add('v');
+
+  /* Start observing after a tick — this prevents the observer from */
+  /* instantly revealing everything that's already in the viewport on load */
+  let hasScrolled=false;
+  const startObserver=()=>{
+    if(hasScrolled)return;hasScrolled=true;
+    const ro=new IntersectionObserver(e=>{
+      e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('v');ro.unobserve(x.target)}});
+    },{threshold:.12,rootMargin:'0px 0px -80px 0px'});
+    allRv.forEach(el=>{if(el!==heroRv&&!el.classList.contains('v'))ro.observe(el)});
+
+    /* Timeline items — each reveals individually with stagger */
+    const tis=document.querySelectorAll('.ti');
+    const tio=new IntersectionObserver(e=>{
+      e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('ti-v');tio.unobserve(x.target)}});
+    },{threshold:.15,rootMargin:'0px 0px -30px 0px'});
+    tis.forEach((t,i)=>{t.style.transitionDelay=i*.08+'s';tio.observe(t)});
+  };
+
+  /* Trigger reveals on first scroll OR after 1.2s (whichever comes first) */
+  /* This means: page loads → hero animates → user scrolls → rest reveals */
+  window.addEventListener('scroll',function once(){startObserver();window.removeEventListener('scroll',once)},{passive:true});
+  setTimeout(startObserver,1200);
+
+  /* --- Scroll progress bar --- */
+  const bar=document.querySelector('.scroll-bar');
+  if(bar){
+    const update=()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'};
+    window.addEventListener('scroll',update,{passive:true});update();
+  }
+
+  /* --- Smooth anchor scroll --- */
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      const t=document.querySelector(a.getAttribute('href'));
+      if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}
+    });
+  });
+})();
+</script>
+</body>
+</html>

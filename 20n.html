@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>20n Research Laboratory — Nick0</title>
-<meta name="description" content="20n builds a universal artificial brain for robots. One brain, any body, zero training, no GPU. Founded by Nicolas Philippe. Based on Active Inference and the Free Energy Principle.">
-<meta property="og:title" content="20n Research Laboratory — Nick0">
-<meta property="og:description" content="The universal brain for robots. One architecture, any body, zero training. Runs on a laptop CPU with no GPU.">
+<title>20n Research Laboratory · Nick0</title>
+<meta name="description" content="20n construit un cerveau artificiel universel pour les robots. Un cerveau, n'importe quel corps, zéro entraînement, pas de GPU. Fondé par Nicolas Philippe. Basé sur l'Active Inference et le Free Energy Principle.">
+<meta property="og:title" content="20n Research Laboratory · Nick0">
+<meta property="og:description" content="Le cerveau universel pour les robots. Une architecture, n'importe quel corps, zéro entraînement. Tourne sur le CPU d'un portable, sans GPU.">
 <meta property="og:type" content="article">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/20n">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/20n">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,6 +32,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .nav-links a:hover{color:#0a0a0a}
 .nav-cta{font-size:12px;font-family:'DM Mono',monospace;background:#0a0a0a;color:#fff;padding:8px 20px;transition:opacity 0.15s;font-weight:500}
 .nav-cta:hover{opacity:0.8}
+.langsw{display:inline-flex;gap:8px;margin-right:16px;vertical-align:middle}.langsw a{font-size:15px;line-height:1;opacity:.35;transition:opacity .15s;text-decoration:none}.langsw a.on,.langsw a:hover{opacity:1}
 
 /* LAYOUT */
 .page{max-width:780px;margin:0 auto;padding:0 48px}
@@ -151,11 +154,12 @@ section{padding:60px 0 0}
 <body>
 
 <nav>
-<a href="/" class="nav-back">&larr; Back to portfolio</a>
+<a href="/" class="nav-back">&larr; Retour au portfolio</a>
 <div class="nav-links">
+<span class="langsw"><a href="/20n" aria-label="Français" lang="fr" class="on">🇫🇷</a><a href="/en/20n" aria-label="English" lang="en">🇬🇧</a></span>
 <a href="https://20n.dev" target="_blank">20n.dev</a>
 <a href="https://github.com/Nick0-ai/20n" target="_blank">GitHub</a>
-<a href="mailto:nick0@20n.dev" class="nav-cta">Get in touch</a>
+<a href="mailto:nick0@20n.dev" class="nav-cta">Me contacter</a>
 </div>
 </nav>
 
@@ -165,26 +169,26 @@ section{padding:60px 0 0}
 <section class="hero">
 <div class="reveal">
 <h1>20n Research Laboratory</h1>
-<p class="subtitle">The universal brain for robots.</p>
+<p class="subtitle">Le cerveau universel pour les robots.</p>
 <div class="hero-meta">
 <div class="hero-meta-item">
-<span class="hero-meta-label">Founded</span>
-<span class="hero-meta-value">January 2026 · present</span>
+<span class="hero-meta-label">Création</span>
+<span class="hero-meta-value">Janvier 2026 · aujourd'hui</span>
 </div>
 <div class="hero-meta-item">
-<span class="hero-meta-label">Founder</span>
+<span class="hero-meta-label">Fondateur</span>
 <span class="hero-meta-value">Nick0 (Nicolas Philippe)</span>
 </div>
 <div class="hero-meta-item">
-<span class="hero-meta-label">Location</span>
+<span class="hero-meta-label">Lieu</span>
 <span class="hero-meta-value">Strasbourg, France · Remote</span>
 </div>
 <div class="hero-meta-item">
-<span class="hero-meta-label">Stage</span>
-<span class="hero-meta-value">Research / Prototype</span>
+<span class="hero-meta-label">Phase</span>
+<span class="hero-meta-value">Recherche / Prototype</span>
 </div>
 </div>
-<p class="hero-intro">20n builds one artificial brain that controls any robot body. Zero training, no cloud, runs on a laptop CPU with no GPU. Built on Active Inference and the Free Energy Principle.</p>
+<p class="hero-intro">20n construit un seul cerveau artificiel capable de contrôler n'importe quel corps de robot. Zéro entraînement, pas de cloud, tourne sur le CPU d'un portable, sans GPU. Construit sur l'Active Inference et le Free Energy Principle.</p>
 </div>
 </section>
 
@@ -193,10 +197,10 @@ section{padding:60px 0 0}
 <!-- THE PROBLEM -->
 <section>
 <div class="reveal">
-<div class="section-label">01 — The problem</div>
+<div class="section-label">01 · Le problème</div>
 <div class="prose">
-<p>The robotics industry has spent over $20 billion trying to build general purpose robots. The result: zero ship at scale. Every robot today uses one model per task. Each skill requires millions of GPU hours. The controllers break the moment they see anything outside their training data. This is not a compute problem. It is an architecture problem. The industry builds narrow specialists and tries to stitch them into something general. That approach has a ceiling, and they have hit it.</p>
-<p>Nobody has built a brain that works across different robot bodies. One you can drop into a biped, a quadruped, or a 17 joint humanoid and have it figure things out on its own. Deep reinforcement learning was never designed for this. It maximizes a reward signal inside a fixed environment. That is a fundamentally different goal than building a system that adapts to any body in any situation.</p>
+<p>L'industrie de la robotique a dépensé plus de 20 milliards de dollars pour construire des robots à usage général. Résultat : rien n'est déployé à grande échelle. Chaque robot actuel utilise un modèle par tâche. Chaque compétence demande des millions d'heures de GPU. Les contrôleurs cassent dès qu'ils rencontrent une situation absente de leurs données d'entraînement. Ce n'est pas un problème de calcul. C'est un problème d'architecture. L'industrie construit des spécialistes étroits et tente de les assembler en quelque chose de général. Cette approche a un plafond, et il est atteint.</p>
+<p>Personne n'a construit un cerveau qui fonctionne sur des corps de robots différents. Un cerveau qu'on peut placer dans un bipède, un quadrupède ou un humanoïde à 17 articulations, et qui se débrouille seul. Le deep reinforcement learning n'a jamais été conçu pour ça. Il maximise un signal de récompense dans un environnement fixe. C'est un objectif fondamentalement différent de celui de construire un système qui s'adapte à n'importe quel corps dans n'importe quelle situation.</p>
 </div>
 </div>
 </section>
@@ -206,14 +210,14 @@ section{padding:60px 0 0}
 <!-- THE SOLUTION -->
 <section>
 <div class="reveal">
-<div class="section-label">02 — The solution</div>
+<div class="section-label">02 · La solution</div>
 <div class="prose">
-<p>The core claim is simple. One brain, one set of parameters, any robot body. You drop it in and it figures out how to move. It learns the physics of its own body in real time, builds a world model on the fly, and picks actions by predicting the future and choosing the path that minimizes uncertainty.</p>
-<p>The architecture rests on two ideas: <strong>Active Inference</strong> (Karl Friston's framework for how biological brains minimize surprise) and <strong>homeokinesis</strong> (Der and Martius's principle of self-organized exploration through internal predictive dynamics). No retraining. No fine tuning. Just drop and go.</p>
+<p>L'affirmation centrale est simple. Un cerveau, un seul jeu de paramètres, n'importe quel corps de robot. On le place, il apprend à bouger. Il apprend la physique de son propre corps en temps réel, construit un modèle du monde à la volée, et choisit ses actions en prédisant le futur pour retenir la trajectoire qui minimise l'incertitude.</p>
+<p>L'architecture repose sur deux idées : l'<strong>Active Inference</strong> (le cadre de Karl Friston qui décrit comment les cerveaux biologiques minimisent la surprise) et l'<strong>homeokinesis</strong> (le principe de Der et Martius, une exploration auto-organisée par dynamique prédictive interne). Pas de réentraînement. Pas de fine tuning. On le place et ça marche.</p>
 </div>
 
 <div class="prose">
-<p>No cloud. No GPU. No cluster. The brain runs entirely on a laptop CPU.</p>
+<p>Pas de cloud. Pas de GPU. Pas de cluster. Le cerveau tourne entièrement sur le CPU d'un ordinateur portable.</p>
 </div>
 </div>
 </section>
@@ -223,51 +227,51 @@ section{padding:60px 0 0}
 <!-- ARCHITECTURE -->
 <section>
 <div class="reveal">
-<div class="section-label">03 — Architecture</div>
+<div class="section-label">03 · Architecture</div>
 <div class="prose">
-<p>Five layers, modeled on the biological brain, operating at different frequencies. Each handles a distinct level of abstraction. They communicate vertically through prediction errors, just like the neocortical hierarchy.</p>
+<p>Cinq couches, calquées sur le cerveau biologique, qui fonctionnent à des fréquences différentes. Chacune gère un niveau d'abstraction distinct. Elles communiquent verticalement par erreurs de prédiction, comme la hiérarchie néocorticale.</p>
 </div>
 
 <div class="arch-layers">
 <div class="arch-layer">
 <div class="arch-layer-name">
-Spinal Cord
-<span class="arch-layer-freq">1,000 Hz</span>
+Moelle épinière
+<span class="arch-layer-freq">1 000 Hz</span>
 </div>
-<div class="arch-layer-desc">Hardwired PD reflexes and posture control. The fastest loop in the system. It reacts before the brain "thinks." Body falling? Joint positions corrected within one millisecond. No learning, no inference, just physics. Keeps the robot upright while higher layers plan.</div>
+<div class="arch-layer-desc">Réflexes PD câblés et contrôle de la posture. La boucle la plus rapide du système. Elle réagit avant que le cerveau ne « pense ». Le corps tombe ? Les positions des articulations sont corrigées en une milliseconde. Pas d'apprentissage, pas d'inférence, juste de la physique. Elle garde le robot debout pendant que les couches supérieures planifient.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
-Cerebellum
+Cervelet
 <span class="arch-layer-freq">100 Hz</span>
 </div>
-<div class="arch-layer-desc">Internal body model via forward simulation. Predicts where every joint will be 10ms into the future. Prediction wrong? Corrects instantly. This is how the brain learns a new body's physics in seconds, not hours.</div>
+<div class="arch-layer-desc">Modèle interne du corps par simulation directe. Prédit la position de chaque articulation 10 ms dans le futur. Prédiction fausse ? Correction immédiate. C'est ainsi que le cerveau apprend la physique d'un nouveau corps en quelques secondes, pas en quelques heures.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
 Cortex
 <span class="arch-layer-freq">10 Hz</span>
 </div>
-<div class="arch-layer-desc">World model. Learns online by minimizing variational free energy (a mathematical proxy for prediction error). No training phase. Updates continuously as sensory data arrives. Something unexpected happens, prediction error propagates down, every layer adjusts.</div>
+<div class="arch-layer-desc">Modèle du monde. Apprend en ligne en minimisant l'énergie libre variationnelle (un substitut mathématique de l'erreur de prédiction). Pas de phase d'entraînement. Mise à jour continue à mesure que les données sensorielles arrivent. Un événement inattendu survient, l'erreur de prédiction se propage vers le bas, chaque couche s'ajuste.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
-Hippocampus
-<span class="arch-layer-freq">Episodic</span>
+Hippocampe
+<span class="arch-layer-freq">Épisodique</span>
 </div>
-<div class="arch-layer-desc">Episodic memory. Stores full sensorimotor experiences as they happen. New situation? The hippocampus retrieves the closest past experience by cosine similarity. Experience based reasoning without a training loop. It remembers what worked.</div>
+<div class="arch-layer-desc">Mémoire épisodique. Stocke les expériences sensorimotrices complètes au moment où elles se produisent. Situation nouvelle ? L'hippocampe retrouve l'expérience passée la plus proche par similarité cosinus. Un raisonnement fondé sur l'expérience, sans boucle d'entraînement. Il se souvient de ce qui a marché.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
-Basal Ganglia
-<span class="arch-layer-freq">Action selection</span>
+Ganglions de la base
+<span class="arch-layer-freq">Sélection d'action</span>
 </div>
-<div class="arch-layer-desc">The decision maker. Evaluates candidate trajectories by computing expected free energy, balancing information gain (exploring unknowns) and goal achievement (reaching desired states). Picks the trajectory that is both safe and informative. Intelligent exploration without a hand crafted reward function.</div>
+<div class="arch-layer-desc">Le décideur. Évalue les trajectoires candidates en calculant l'énergie libre attendue, en équilibrant gain d'information (explorer l'inconnu) et atteinte des objectifs (rejoindre les états désirés). Retient la trajectoire à la fois sûre et informative. Une exploration intelligente sans fonction de récompense écrite à la main.</div>
 </div>
 </div>
 
 <div class="callout">
-All five layers are unified by the <strong>Free Energy Principle</strong>. No backpropagation. No gradient descent. No loss function. The brain adapts through prediction and correction, the same mechanism biological nervous systems have used for hundreds of millions of years.
+Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. Pas de rétropropagation. Pas de descente de gradient. Pas de fonction de perte. Le cerveau s'adapte par prédiction et correction, le mécanisme que les systèmes nerveux biologiques utilisent depuis des centaines de millions d'années.
 </div>
 </div>
 </section>
@@ -277,11 +281,11 @@ All five layers are unified by the <strong>Free Energy Principle</strong>. No ba
 <!-- ACTIVE INFERENCE -->
 <section>
 <div class="reveal">
-<div class="section-label">04 — Active Inference</div>
+<div class="section-label">04 · Active Inference</div>
 <div class="prose">
-<p>Active Inference is Karl Friston's theory of brain function. The central idea: all living systems minimize surprise. The brain maintains a generative model of the world and constantly predicts what it should sense. When prediction matches reality, nothing happens. When there is a mismatch, two options: update the model (perception) or act on the world to make the prediction come true (action). Predict, act, correct. Continuously.</p>
-<p>This is fundamentally different from RL. Reinforcement learning agents maximize a reward signal and need millions of trials to get there. Active Inference agents need no reward function. They reduce uncertainty. Exploration emerges naturally from the math. RL requires massive offline training and breaks outside its distribution. Active Inference works in real time and adapts on the fly because it never stops updating its model.</p>
-<p>Every layer of the 20n architecture implements free energy minimization. The spinal cord minimizes proprioceptive error. The cerebellum minimizes forward model error. The cortex minimizes world model error. The basal ganglia minimizes expected free energy over future trajectories. One principle, applied at every scale.</p>
+<p>L'Active Inference est la théorie du fonctionnement du cerveau de Karl Friston. L'idée centrale : tout système vivant minimise la surprise. Le cerveau entretient un modèle génératif du monde et prédit en permanence ce qu'il devrait percevoir. Quand la prédiction colle à la réalité, rien ne se passe. Quand il y a un écart, deux options : mettre à jour le modèle (perception) ou agir sur le monde pour rendre la prédiction vraie (action). Prédire, agir, corriger. En continu.</p>
+<p>C'est fondamentalement différent du RL. Les agents de reinforcement learning maximisent un signal de récompense et ont besoin de millions d'essais pour y arriver. Les agents en Active Inference n'ont pas besoin de fonction de récompense. Ils réduisent l'incertitude. L'exploration émerge naturellement des mathématiques. Le RL exige un entraînement massif hors ligne et casse hors de sa distribution. L'Active Inference fonctionne en temps réel et s'adapte à la volée parce qu'elle ne cesse jamais de mettre à jour son modèle.</p>
+<p>Chaque couche de l'architecture 20n implémente la minimisation de l'énergie libre. La moelle épinière minimise l'erreur proprioceptive. Le cervelet minimise l'erreur du modèle direct. Le cortex minimise l'erreur du modèle du monde. Les ganglions de la base minimisent l'énergie libre attendue sur les trajectoires futures. Un seul principe, appliqué à toutes les échelles.</p>
 </div>
 </div>
 </section>
@@ -291,51 +295,51 @@ All five layers are unified by the <strong>Free Energy Principle</strong>. No ba
 <!-- RESULTS -->
 <section>
 <div class="reveal">
-<div class="section-label">05 — Results and benchmarks</div>
+<div class="section-label">05 · Résultats et benchmarks</div>
 <div class="prose">
-<p>Validated on three standard morphologies in <strong>MuJoCo</strong>. Score of 1000 = maximum achievable performance.</p>
+<p>Validé sur trois morphologies standard dans <strong>MuJoCo</strong>. Un score de 1000 = la performance maximale atteignable.</p>
 </div>
 
 <table class="bench-table">
 <thead>
 <tr>
 <th>Robot</th>
-<th>Joints</th>
-<th>Max score</th>
-<th>Mean score</th>
-<th>Status</th>
+<th>Articulations</th>
+<th>Score max</th>
+<th>Score moyen</th>
+<th>Statut</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Walker2d</strong></td>
-<td>6 joints (2D)</td>
+<td>6 articulations (2D)</td>
 <td><span class="score-max">1000</span></td>
 <td><span class="score-val">952</span></td>
-<td><span class="status">Near perfect locomotion</span></td>
+<td><span class="status">Locomotion quasi parfaite</span></td>
 </tr>
 <tr>
 <td><strong>Ant</strong></td>
-<td>8 joints (3D)</td>
+<td>8 articulations (3D)</td>
 <td><span class="score-max">1000</span></td>
 <td><span class="score-val">667</span></td>
-<td><span class="status">Solved</span></td>
+<td><span class="status">Résolu</span></td>
 </tr>
 <tr>
 <td><strong>Humanoid</strong></td>
-<td>17 joints (3D)</td>
+<td>17 articulations (3D)</td>
 <td><span class="score-val">474</span></td>
 <td>163</td>
-<td><span class="status">Hardest benchmark, improving</span></td>
+<td><span class="status">Benchmark le plus dur, en progression</span></td>
 </tr>
 </tbody>
 </table>
 
 <div class="prose">
-<p><strong>Walker2d.</strong> Planar biped, 6 joints. Mean score 952/1000. Near perfect locomotion, smooth and stable gait.</p>
-<p><strong>Ant.</strong> Quadruped, 8 joints, full 3D. Max 1000, mean 667. Learns to coordinate all four legs within seconds of deployment.</p>
-<p><strong>Humanoid.</strong> The hardest benchmark in MuJoCo. 17 joints, full 3D, inherently unstable. Currently at 474 max and improving. Zero training, a fraction of the compute.</p>
-<p>Same brain, same parameters, every body above. No retraining between morphologies.</p>
+<p><strong>Walker2d.</strong> Bipède planaire, 6 articulations. Score moyen de 952/1000. Locomotion quasi parfaite, démarche fluide et stable.</p>
+<p><strong>Ant.</strong> Quadrupède, 8 articulations, 3D complète. Max 1000, moyenne 667. Apprend à coordonner ses quatre pattes quelques secondes après le déploiement.</p>
+<p><strong>Humanoid.</strong> Le benchmark le plus dur de MuJoCo. 17 articulations, 3D complète, instable par nature. Actuellement à 474 en score max, en progression. Zéro entraînement, une fraction du calcul.</p>
+<p>Même cerveau, mêmes paramètres, pour chacun des corps ci-dessus. Aucun réentraînement entre les morphologies.</p>
 </div>
 </div>
 </section>
@@ -345,46 +349,46 @@ All five layers are unified by the <strong>Free Energy Principle</strong>. No ba
 <!-- STATUS AND ROADMAP -->
 <section>
 <div class="reveal">
-<div class="section-label">06 — Status and roadmap</div>
+<div class="section-label">06 · État et feuille de route</div>
 <div class="prose">
-<p>Solo operation, founded and built by Nick0 (Nicolas Philippe). Strasbourg, France. Independent research project, run alongside freelance engineering work.</p>
-<p>Won <strong>first place at Innov Hack Paris 2026</strong> (150 participants). Codebase is private for now, with partial open sourcing planned.</p>
+<p>Opération solo, fondée et construite par Nick0 (Nicolas Philippe). Strasbourg, France. Projet de recherche indépendant, mené en parallèle d'une activité d'ingénierie freelance.</p>
+<p><strong>Première place à Innov Hack Paris 2026</strong> (150 participants). Le code est privé pour le moment, une ouverture partielle en open source est prévue.</p>
 </div>
 
 <div class="roadmap">
 <div class="roadmap-item">
-<div class="roadmap-phase current">Now</div>
+<div class="roadmap-phase current">Actuel</div>
 <div class="roadmap-content">
-<h4>Core architecture validation</h4>
-<p>Multiple bodies validated in simulation. Improving Humanoid performance.</p>
+<h4>Validation de l'architecture de base</h4>
+<p>Plusieurs corps validés en simulation. Amélioration des performances sur Humanoid.</p>
 </div>
 </div>
 <div class="roadmap-item">
-<div class="roadmap-phase">Next</div>
+<div class="roadmap-phase">Ensuite</div>
 <div class="roadmap-content">
-<h4>More body types</h4>
-<p>Swimming bodies, snake morphologies, manipulators. Anything with joints and actuators.</p>
+<h4>Plus de types de corps</h4>
+<p>Corps nageurs, morphologies de serpent, manipulateurs. Tout ce qui a des articulations et des actionneurs.</p>
 </div>
 </div>
 <div class="roadmap-item">
-<div class="roadmap-phase">Q3 2026</div>
+<div class="roadmap-phase">T3 2026</div>
 <div class="roadmap-content">
-<h4>Sim to real transfer</h4>
-<p>Active Inference is inherently robust to model mismatch, which makes sim to real more natural than RL based approaches.</p>
+<h4>Transfert de la simulation au réel</h4>
+<p>L'Active Inference est par nature robuste aux écarts de modèle, ce qui rend le passage au réel plus naturel qu'avec les approches fondées sur le RL.</p>
 </div>
 </div>
 <div class="roadmap-item">
-<div class="roadmap-phase">Q4 2026</div>
+<div class="roadmap-phase">T4 2026</div>
 <div class="roadmap-content">
-<h4>Real hardware demo</h4>
-<p>First proof the architecture works outside simulation.</p>
+<h4>Démo sur matériel réel</h4>
+<p>Première preuve que l'architecture fonctionne hors simulation.</p>
 </div>
 </div>
 <div class="roadmap-item">
 <div class="roadmap-phase">2027</div>
 <div class="roadmap-content">
-<h4>Fundraise and commercialize</h4>
-<p>Seed round, team scaling, licensing the brain to robot manufacturers.</p>
+<h4>Commercialisation</h4>
+<p>Licence du cerveau aux fabricants de robots.</p>
 </div>
 </div>
 </div>
@@ -396,12 +400,12 @@ All five layers are unified by the <strong>Free Energy Principle</strong>. No ba
 <!-- LINKS -->
 <section>
 <div class="reveal">
-<div class="section-label">07 — Links</div>
+<div class="section-label">07 · Liens</div>
 <div class="links-row">
 <a href="https://20n.dev" target="_blank" class="link-btn primary">20n.dev</a>
 <a href="https://github.com/Nick0-ai/20n" target="_blank" class="link-btn secondary">GitHub</a>
 <a href="mailto:nick0@20n.dev" class="link-btn secondary">nick0@20n.dev</a>
-<a href="/" class="link-btn secondary">&larr; Back to portfolio</a>
+<a href="/" class="link-btn secondary">&larr; Retour au portfolio</a>
 </div>
 </div>
 </section>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friday — Nick0</title>
+<meta name="description" content="Friday: an autonomous AI agent that controlled your Mac using computer vision and chain of thought reasoning. No APIs, no cloud. Built by Nicolas Philippe.">
+<meta property="og:title" content="Friday — Nick0">
+<meta property="og:description" content="The AI that controlled your Mac. Autonomous agent using computer vision and reasoning.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/friday">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/friday">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#fff;color:#0a0a0a;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+::selection{background:#0a0a0a;color:#fff}
+a{color:inherit;text-decoration:none}
+
+/* BACK NAV */
+.back-nav{padding:28px 48px;border-bottom:1px solid #f0f0f0}
+.back-link{font-family:'DM Mono',monospace;font-size:13px;color:#999;transition:color 0.15s;letter-spacing:0.01em}
+.back-link:hover{color:#0a0a0a}
+.langsw{display:inline-flex;gap:8px;margin-right:16px;vertical-align:middle}.langsw a{font-size:15px;line-height:1;opacity:.35;transition:opacity .15s;text-decoration:none}.langsw a.on,.langsw a:hover{opacity:1}
+
+/* HERO */
+.project-hero{padding:80px 48px 72px;max-width:720px;margin:0 auto;text-align:center}
+.project-tag{font-family:'DM Mono',monospace;font-size:11px;color:#999;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:24px}
+.project-title{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(48px,7vw,72px);font-weight:400;letter-spacing:-0.02em;line-height:1.05;margin-bottom:16px}
+.project-subtitle{font-size:18px;color:#555;line-height:1.7;max-width:520px;margin:0 auto 28px}
+.project-meta{font-family:'DM Mono',monospace;font-size:12px;color:#bbb;letter-spacing:0.04em}
+.project-meta span{margin:0 6px}
+
+/* CONTENT */
+.content{max-width:680px;margin:0 auto;padding:0 48px}
+.content-section{margin-bottom:72px}
+.content-label{font-family:'DM Mono',monospace;font-size:11px;color:#999;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:20px}
+.content-heading{font-family:'Instrument Serif',Georgia,serif;font-size:24px;font-weight:400;letter-spacing:-0.01em;line-height:1.2;margin-bottom:16px}
+.content p{font-size:15px;color:#444;line-height:1.9;margin-bottom:16px}
+.content p:last-child{margin-bottom:0}
+.content strong{color:#0a0a0a;font-weight:600}
+
+/* METRICS ROW */
+.metrics-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:32px 0}
+.metric-card{border:1px solid #eee;padding:24px;text-align:center}
+.metric-val{font-family:'DM Mono',monospace;font-size:28px;font-weight:700;line-height:1}
+.metric-label{font-size:11px;color:#888;text-transform:uppercase;letter-spacing:0.08em;margin-top:6px}
+
+/* CAPABILITY LIST */
+.capability-list{list-style:none;margin:20px 0}
+.capability-list li{font-size:15px;color:#444;line-height:1.9;padding:8px 0;border-bottom:1px solid #f5f5f5;padding-left:20px;position:relative}
+.capability-list li:last-child{border-bottom:none}
+.capability-list li::before{content:'';position:absolute;left:0;top:17px;width:6px;height:6px;background:#0a0a0a;border-radius:50%}
+
+/* PIPELINE BLOCK */
+.pipeline{background:#fafafa;border:1px solid #eee;padding:28px 32px;margin:24px 0;font-family:'DM Mono',monospace;font-size:13px;line-height:2.2}
+.pipeline .step{color:#0a0a0a;font-weight:600}
+.pipeline .desc{color:#888;font-weight:400}
+.pipeline .arrow{color:#ccc;display:block;padding-left:16px;line-height:1.6;font-size:11px}
+
+/* VERSIONS */
+.versions-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+.version-card{border:1px solid #eee;padding:28px}
+.version-card h4{font-family:'DM Mono',monospace;font-size:14px;font-weight:600;margin-bottom:10px}
+.version-card p{font-size:14px;color:#555;line-height:1.8}
+
+/* STACK */
+.stack-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.stack-tag{font-family:'DM Mono',monospace;font-size:12px;padding:8px 16px;border:1px solid #eee;color:#555;transition:all 0.15s}
+.stack-tag:hover{border-color:#0a0a0a;color:#0a0a0a}
+
+/* LINKS */
+.project-links{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.project-link{font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#0a0a0a;padding:12px 24px;border:1px solid #ddd;transition:all 0.15s;letter-spacing:0.01em}
+.project-link:hover{border-color:#0a0a0a}
+
+/* QUOTE BLOCK */
+.insight{border-left:3px solid #0a0a0a;padding:20px 24px;margin:28px 0;background:#fafafa}
+.insight p{font-size:15px;color:#333;line-height:1.8;font-weight:500;margin-bottom:0}
+
+/* DIVIDER */
+.divider{width:48px;height:2px;background:#eee;margin:72px auto}
+
+/* FOOTER */
+footer{text-align:center;padding:48px;border-top:1px solid #f0f0f0;margin-top:40px}
+footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.back-nav{padding:20px}
+.project-hero{padding:48px 20px 56px}
+.content{padding:0 20px}
+.metrics-row{grid-template-columns:1fr}
+.versions-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.project-title{font-size:40px}
+.content{padding:0 16px}
+.project-links{flex-direction:column}
+}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<div class="back-nav">
+<span class="langsw"><a href="/friday" aria-label="Français" lang="fr">🇫🇷</a><a href="/en/friday" aria-label="English" lang="en" class="on">🇬🇧</a></span>
+<a href="/en/" class="back-link">&larr; Back to portfolio</a>
+</div>
+
+<header class="project-hero">
+<div class="project-tag reveal">Autonomous Agent &middot; Computer Vision &middot; macOS</div>
+<h1 class="project-title reveal">Friday</h1>
+<p class="project-subtitle reveal">The AI that controlled your Mac.</p>
+<div class="project-meta reveal">
+<span>September 2025</span> &middot; <span>January 2026</span> &middot; <span>Solo project</span>
+</div>
+</header>
+
+<div class="content">
+
+<!-- WHAT WAS FRIDAY -->
+<div class="content-section reveal">
+<div class="content-label">What was Friday</div>
+<h2 class="content-heading">An autonomous AI agent for macOS</h2>
+<p>Friday wasn't a chatbot or a voice assistant. It was an autonomous agent that could see the screen, move the mouse, type on the keyboard, and complete complex tasks on its own. No APIs, no cloud, no shortcuts. It used computer vision and chain of thought reasoning to perceive the display and decide what to do next, exactly like a human sitting at a computer. Except faster, and it never got tired.</p>
+
+<div class="metrics-row">
+<div class="metric-card">
+<div class="metric-val">100%</div>
+<div class="metric-label">On device</div>
+</div>
+<div class="metric-card">
+<div class="metric-val">0</div>
+<div class="metric-label">APIs used</div>
+</div>
+<div class="metric-card">
+<div class="metric-val">V2</div>
+<div class="metric-label">Final version</div>
+</div>
+</div>
+</div>
+
+<!-- HOW IT WORKED -->
+<div class="content-section reveal">
+<div class="content-label">How it worked</div>
+<h2 class="content-heading">See the screen, understand it, act on it</h2>
+<p>Friday continuously screenshotted the display, ran OCR and vision models on it, and built a mental model of everything visible: buttons, text fields, menus, windows. From that understanding, it decided what to do next.</p>
+<p>It could click, type, scroll, switch apps, and chain multi step workflows across different programs. For complex tasks, it used chain of thought reasoning to break the problem down and execute each step in sequence.</p>
+<p>The most interesting behavior was tool delegation. Friday understood which app was best for which job. Need to write something? It opened ChatGPT. Build a presentation? Gamma. Design work? Canva. Research? Perplexity. It picked the right tool, just like you would.</p>
+
+<div class="pipeline">
+<span class="step">1. Screenshot</span> <span class="desc">capture the full screen at regular intervals</span>
+<span class="arrow">&darr;</span>
+<span class="step">2. OCR + Vision</span> <span class="desc">extract all text, identify UI elements</span>
+<span class="arrow">&darr;</span>
+<span class="step">3. State Model</span> <span class="desc">build a structured representation of what is on screen</span>
+<span class="arrow">&darr;</span>
+<span class="step">4. Reasoning</span> <span class="desc">chain of thought to decide the next action</span>
+<span class="arrow">&darr;</span>
+<span class="step">5. Execution</span> <span class="desc">mouse click, keyboard input, scroll, or app switch</span>
+<span class="arrow">&darr;</span>
+<span class="step">6. Verification</span> <span class="desc">re-capture, confirm the action succeeded, continue</span>
+<span class="arrow">&circlearrowleft; loop</span>
+</div>
+</div>
+
+<!-- WHAT FRIDAY COULD DO -->
+<div class="content-section reveal">
+<div class="content-label">Capabilities</div>
+<h2 class="content-heading">What Friday could actually do</h2>
+<ul class="capability-list">
+<li>Build full presentations: open the app, write content, add slides, format the layout</li>
+<li>Draft and send emails: navigate to the mail client, compose, review, send</li>
+<li>Research across multiple sources, compile findings, output a structured summary</li>
+<li>Process PDFs: open, extract key info, reorganize content</li>
+<li>Navigate complex interfaces with nested menus, dropdowns, and multi page forms</li>
+<li>Switch between apps seamlessly, carrying context from one tool to the next</li>
+<li>Handle errors and unexpected states by recognizing failures and adapting on the fly</li>
+</ul>
+</div>
+
+<!-- TWO VERSIONS -->
+<div class="content-section reveal">
+<div class="content-label">Evolution</div>
+<h2 class="content-heading">Two versions, both fully on device</h2>
+<p>Friday went through two major iterations. No external servers or cloud processing in either.</p>
+
+<div class="versions-grid">
+<div class="version-card">
+<h4>V1</h4>
+<p>Proof of concept. Basic screen reading, simple action execution, linear reasoning. Minimal error handling, but it proved the core idea: an AI could perceive a GUI and interact with it through synthetic input.</p>
+</div>
+<div class="version-card">
+<h4>V2</h4>
+<p>The real version. Deeper reasoning chains that planned several steps ahead, robust error recovery, smarter action planning for complex tasks. The perception pipeline got significantly more accurate too.</p>
+</div>
+</div>
+</div>
+
+<!-- WHY IT MATTERED -->
+<div class="content-section reveal">
+<div class="content-label">Why it mattered</div>
+<h2 class="content-heading">The real takeaway</h2>
+<p>Friday proved that an AI brain could perceive and act on a complex environment in real time. Not through APIs or pre programmed scripts. It literally saw the interface and interacted with it the way a human would. That's a fundamentally different approach from most AI tools, which work behind the scenes through programmatic interfaces.</p>
+
+<div class="insight">
+<p>If a brain can control a screen by seeing and acting on it, what happens when the environment is not a screen but a physical robot body? That question became the foundation of 20n.</p>
+</div>
+
+<p>The perception · reasoning · action loop that powered Friday is the same loop that powers biological organisms. Friday ran it in a digital environment. The natural next step was to run it in the physical world. That's what led Nick0 to leave Friday behind and go all in on robotics.</p>
+</div>
+
+<!-- WHY IT STOPPED -->
+<div class="content-section reveal">
+<div class="content-label">Why it stopped</div>
+<h2 class="content-heading">The concept was proven. The real frontier was elsewhere.</h2>
+<p>Controlling a screen was the proof of concept. But a screen is a controlled, predictable, 2D environment. A physical robot body deals with gravity, friction, inertia, and a world that doesn't pause when you stop to think. That's where the real difficulty is, and that's where the real impact would come from. So Nick0 went all in on robotics. Friday's core architecture (the perception · reasoning · action loop, the continuous state monitoring) became the conceptual foundation of <strong>20n Research Laboratory</strong>. Friday was not abandoned. It graduated.</p>
+</div>
+
+<div class="divider"></div>
+
+<!-- TECHNICAL STACK -->
+<div class="content-section reveal">
+<div class="content-label">Technical stack</div>
+<h2 class="content-heading">Built with</h2>
+<p>Intentionally minimal. Just what's needed to capture the screen, understand it, reason about it, and act on it.</p>
+<div class="stack-row">
+<span class="stack-tag">Python</span>
+<span class="stack-tag">Computer Vision</span>
+<span class="stack-tag">OCR (Tesseract)</span>
+<span class="stack-tag">pyautogui</span>
+<span class="stack-tag">LLM Reasoning</span>
+<span class="stack-tag">Screenshots</span>
+<span class="stack-tag">macOS</span>
+</div>
+</div>
+
+<!-- LINKS -->
+<div class="content-section reveal">
+<div class="content-label">Links</div>
+<p>Friday is no longer active. The website now serves as a transition page pointing to 20n, the project that grew directly out of Friday's core ideas.</p>
+<div class="project-links">
+<a href="https://usefriday.app" target="_blank" rel="noopener" class="project-link">usefriday.app &rarr;</a>
+<a href="/en/" class="project-link">&larr; Back to portfolio</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>Nick0 &copy; 2026</p>
+</footer>
+
+<script>
+const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>

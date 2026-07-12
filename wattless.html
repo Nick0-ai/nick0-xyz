@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wattless + Eve — Nick Halton</title>
-<meta name="description" content="Wattless: a full stack Cloud FinOps and GreenOps orchestrator. Eve: an autonomous AI agent that creates, deploys, and trains AI models from a single conversation.">
-<meta property="og:title" content="Wattless + Eve — Nick Halton">
-<meta property="og:description" content="Built in one session at Hack'Europe, Paris Saclay. Cloud FinOps orchestrator + autonomous AI agent.">
+<title>Wattless + Eve · Nick Halton</title>
+<meta name="description" content="Wattless : un orchestrateur Cloud FinOps et GreenOps full stack. Eve : un agent IA autonome qui crée, déploie et entraîne des modèles d'IA à partir d'une simple conversation.">
+<meta property="og:title" content="Wattless + Eve · Nick Halton">
+<meta property="og:description" content="Construit en une session au Hack'Europe, Paris Saclay. Orchestrateur Cloud FinOps + agent IA autonome.">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/wattless">
+<link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/wattless">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +23,7 @@ a{color:inherit;text-decoration:none}
 
 /* BACK NAV */
 .back-nav{padding:28px 48px;border-bottom:1px solid #f0f0f0}
+.langsw{display:inline-flex;gap:8px;margin-right:16px;vertical-align:middle}.langsw a{font-size:15px;line-height:1;opacity:.35;transition:opacity .15s;text-decoration:none}.langsw a.on,.langsw a:hover{opacity:1}
 .back-link{font-family:'DM Mono',monospace;font-size:13px;color:#999;transition:color 0.15s;letter-spacing:0.01em}
 .back-link:hover{color:#0a0a0a}
 
@@ -86,15 +89,15 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <body>
 
 <div class="back-nav">
-<a href="/" class="back-link">&larr; Back to portfolio</a>
+<span class="langsw"><a href="/wattless" aria-label="Français" lang="fr" class="on">🇫🇷</a><a href="/en/wattless" aria-label="English" lang="en">🇬🇧</a></span><a href="/" class="back-link">&larr; Retour au portfolio</a>
 </div>
 
 <header class="project-hero">
-<div class="project-tag reveal">Cloud FinOps &middot; GreenOps &middot; Autonomous Agent</div>
+<div class="project-tag reveal">Cloud FinOps &middot; GreenOps &middot; Agent autonome</div>
 <h1 class="project-title reveal">Wattless + Eve</h1>
-<p class="project-subtitle reveal">Built in one session at Hack'Europe, Paris Saclay.</p>
+<p class="project-subtitle reveal">Construit en une session au Hack'Europe, Paris Saclay.</p>
 <div class="project-meta reveal">
-<span>February 2026</span> &middot; <span>Hack'Europe</span> &middot; <span>With William Miserolle</span>
+<span>Février 2026</span> &middot; <span>Hack'Europe</span> &middot; <span>Avec William Miserolle</span>
 </div>
 </header>
 
@@ -102,27 +105,27 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- WHAT IS WATTLESS -->
 <div class="content-section reveal">
-<div class="content-label">What is Wattless</div>
-<h2 class="content-heading">A Cloud FinOps and GreenOps orchestrator</h2>
-<p>Nick built Wattless from scratch during Hack'Europe at Paris Saclay, one of Europe's largest student hackathons, together with <strong>William Miserolle</strong>. Wattless is a Cloud FinOps and GreenOps orchestrator. It monitors GPU usage across multiple cloud providers, spots waste in real time, and recommends optimizations to cut both cost and carbon emissions from AI workloads.</p>
-<p>Nick handled the full stack: a React and TypeScript frontend that visualizes spending, carbon metrics, and workload performance in a single view, and a Node.js backend that handles cloud provider integrations and the data aggregation layer powering it all.</p>
+<div class="content-label">Qu'est-ce que Wattless</div>
+<h2 class="content-heading">Un orchestrateur Cloud FinOps et GreenOps</h2>
+<p>Nick a construit Wattless de zéro pendant Hack'Europe à Paris Saclay, l'un des plus grands hackathons étudiants d'Europe, avec <strong>William Miserolle</strong>. Wattless est un orchestrateur Cloud FinOps et GreenOps. Il surveille l'utilisation des GPU chez plusieurs fournisseurs cloud, repère le gaspillage en temps réel et recommande des optimisations pour réduire à la fois le coût et les émissions carbone des workloads IA.</p>
+<p>Nick a pris en charge toute la stack : un frontend React et TypeScript qui affiche les dépenses, les métriques carbone et les performances des workloads dans une seule vue, et un backend Node.js qui gère les intégrations avec les fournisseurs cloud et la couche d'agrégation de données qui alimente le tout.</p>
 </div>
 
 <!-- WHAT IS EVE -->
 <div class="content-section reveal">
-<div class="content-label">What is Eve</div>
-<h2 class="content-heading">An autonomous AI agent on top of Wattless</h2>
-<p>Eve is an autonomous AI agent built on top of Wattless. Describe the model you want in plain language, and Eve handles the rest: generates training code, picks the optimal GPU on cost and performance, deploys to the right cloud provider, and monitors the run end to end. If something breaks, she adjusts without human intervention.</p>
-<p>The best analogy is AutoML, but fully conversational and fully autonomous. You could say "I need a sentiment classifier for French restaurant reviews, keep costs under fifty dollars" and Eve would figure out the architecture, the dataset pipeline, the training schedule, and the deployment target. Natural language in, deployed model out.</p>
+<div class="content-label">Qu'est-ce que Eve</div>
+<h2 class="content-heading">Un agent IA autonome au-dessus de Wattless</h2>
+<p>Eve est un agent IA autonome construit au-dessus de Wattless. Décrivez le modèle que vous voulez en langage naturel, et Eve s'occupe du reste : elle génère le code d'entraînement, choisit le GPU optimal en coût et en performance, déploie chez le bon fournisseur cloud et supervise l'exécution de bout en bout. Si quelque chose casse, elle s'ajuste sans intervention humaine.</p>
+<p>La meilleure analogie, c'est AutoML, mais entièrement conversationnel et entièrement autonome. Vous pourriez dire « j'ai besoin d'un classifieur de sentiment pour des avis de restaurants français, budget sous cinquante dollars » et Eve déterminerait l'architecture, le pipeline de données, le planning d'entraînement et la cible de déploiement. Du langage naturel en entrée, un modèle déployé en sortie.</p>
 </div>
 
 <!-- WHY IT MATTERS -->
 <div class="content-section reveal">
-<div class="content-label">Why it matters</div>
-<h2 class="content-heading">An AI system that creates other AI systems</h2>
-<p>Eve is an AI system that creates other AI systems. That means bridging ambiguous human intent and precise technical execution across the full stack: code generation, infrastructure selection, deployment, monitoring. All of it built solo at a hackathon.</p>
+<div class="content-label">Pourquoi c'est important</div>
+<h2 class="content-heading">Un système d'IA qui crée d'autres systèmes d'IA</h2>
+<p>Eve est un système d'IA qui crée d'autres systèmes d'IA. Il faut donc relier une intention humaine ambiguë à une exécution technique précise, sur toute la stack : génération de code, choix d'infrastructure, déploiement, supervision. Le tout construit en solo pendant un hackathon.</p>
 <div class="highlight-box">
-<p><strong>The core insight:</strong> Wattless made AI infrastructure legible. Eve made it invisible. One gives you control, the other removes the need for it.</p>
+<p><strong>L'idée centrale :</strong> Wattless a rendu l'infrastructure IA lisible. Eve l'a rendue invisible. L'un vous donne le contrôle, l'autre en supprime le besoin.</p>
 </div>
 </div>
 
@@ -130,9 +133,9 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- TECHNICAL STACK -->
 <div class="content-section reveal">
-<div class="content-label">Technical stack</div>
-<h2 class="content-heading">Built with</h2>
-<p>Two codebases. Wattless in JavaScript and TypeScript, Eve in Python for the ML ecosystem.</p>
+<div class="content-label">Stack technique</div>
+<h2 class="content-heading">Construit avec</h2>
+<p>Deux bases de code. Wattless en JavaScript et TypeScript, Eve en Python pour l'écosystème ML.</p>
 <div class="stack-row">
 <span class="stack-tag">React</span>
 <span class="stack-tag">TypeScript</span>
@@ -144,13 +147,13 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 <!-- STATUS -->
 <div class="content-section reveal">
-<div class="content-label">Status</div>
-<p>Wattless is live. Nick Halton built the frontend and backend with William Miserolle, then moved on to Friday and 20n Research Laboratory. The progression was natural: Wattless proved he could ship complex cloud infrastructure, Eve proved he could build autonomous agents, and that combination fed directly into the more ambitious work that followed.</p>
+<div class="content-label">Statut</div>
+<p>Wattless est en ligne. Nick Halton a construit le frontend et le backend avec William Miserolle, puis est passé à Friday et au 20n Research Laboratory. La suite était logique : Wattless a prouvé qu'il pouvait livrer une infrastructure cloud complexe, Eve qu'il pouvait construire des agents autonomes, et cette combinaison a mené directement aux projets plus ambitieux qui ont suivi.</p>
 <div class="project-links">
 <a href="https://wattless.cloud/" target="_blank" rel="noopener" class="project-link">wattless.cloud &rarr;</a>
-<a href="/" class="project-link">&larr; Back to portfolio</a>
+<a href="/" class="project-link">&larr; Retour au portfolio</a>
 </div>
-<div><span class="status-badge">Live</span></div>
+<div><span class="status-badge">En ligne</span></div>
 </div>
 
 </div>
