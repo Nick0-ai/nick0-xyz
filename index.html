@@ -1,26 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nick Halton</title>
-<meta name="description" content="Nick Halton, 19. Founder of 20n Research Laboratory. Building the universal brain for robots.">
-<meta property="og:title" content="Nick Halton">
-<meta property="og:description" content="19, Paris. Building the universal brain for robots.">
+<title>Nicolas Philippe (Nick Halton) · Développeur freelance Python, Django et IA</title>
+<meta name="description" content="Développeur freelance full stack et IA. Django, FastAPI, agents LLM, automatisations. Disponible immédiatement, full remote. Strasbourg, France.">
+<meta property="og:title" content="Nicolas Philippe (Nick Halton) · Développeur freelance Python, Django et IA">
+<meta property="og:description" content="Développeur freelance full stack et IA. Django, FastAPI, agents LLM, automatisations. Disponible immédiatement, full remote. Strasbourg, France.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nick0.xyz">
 <meta property="og:image" content="https://www.nick0.xyz/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nick Halton, Paris, Building the universal brain for robots">
+<meta property="og:image:alt" content="Nicolas Philippe, développeur freelance Python, Django et IA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nick Halton">
-<meta name="twitter:description" content="19, Paris. Building the universal brain for robots.">
+<meta name="twitter:title" content="Nicolas Philippe (Nick Halton) · Développeur freelance Python, Django et IA">
+<meta name="twitter:description" content="Développeur freelance full stack et IA. Django, FastAPI, agents LLM, automatisations. Disponible immédiatement, full remote. Strasbourg, France.">
 <meta name="twitter:image" content="https://www.nick0.xyz/og-image.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nicolas Philippe",
+  "alternateName": "Nick Halton",
+  "jobTitle": "Développeur freelance Python, Django et IA",
+  "url": "https://www.nick0.xyz",
+  "email": "mailto:nick0@20n.dev",
+  "address": {"@type": "PostalAddress", "addressLocality": "Strasbourg", "addressCountry": "FR"},
+  "sameAs": ["https://github.com/Nick0-ai", "https://linkedin.com/in/nick0-", "https://x.com/Nick0_xyz", "https://20n.dev"]
+}
+</script>
 <style>
 :root{
   --bg:#f5f3ef;--white:#fff;--text:#1a1a1a;--dim:#555;--muted:#999;
@@ -53,22 +66,36 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .nr .cta:hover{background:var(--text);color:var(--bg)!important}
 
 /* ===================== HERO ===================== */
-.hero{padding:180px 0 100px}
+.hero{padding:170px 0 90px}
 .hero .w{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
 .hero-text{flex:1;min-width:0}
 .hero h1{
   font-family:var(--serif);
-  font-size:clamp(60px,11vw,130px);
-  font-weight:400;line-height:.88;
+  font-size:clamp(48px,8.5vw,100px);
+  font-weight:400;line-height:.92;
   letter-spacing:-.04em;
-  margin-bottom:20px;
+  margin-bottom:14px;
+}
+.hero-alias{
+  font-family:var(--mono);font-size:13px;
+  color:var(--muted);letter-spacing:.04em;
+  margin-bottom:30px;
 }
 .hero-sub{
   font-family:var(--serif);font-style:italic;
   font-size:clamp(22px,3vw,34px);
   color:var(--dim);line-height:1.3;
-  margin-bottom:32px;
+  margin-bottom:18px;
 }
+.hero-desc{
+  font-size:15px;color:var(--dim);line-height:1.8;
+  max-width:520px;
+}
+.hero-btns{display:flex;gap:14px;margin:30px 0 20px;flex-wrap:wrap}
+.btn{font-family:var(--mono);font-size:13px;padding:12px 26px;border:1px solid var(--text);display:inline-block;transition:all .3s var(--ease)}
+.btn-p{background:var(--text);color:var(--bg)}
+.btn-p:hover{background:transparent;color:var(--text)}
+.btn-s:hover{background:var(--text);color:var(--bg);transform:translateY(-1px)}
 .hero-meta{
   font-family:var(--mono);font-size:13px;
   color:var(--muted);letter-spacing:.02em;
@@ -79,25 +106,24 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .hero-links a svg{width:36px;height:36px;fill:var(--text)}
 .hero-links a .ico-20n{display:block;width:44px;height:44px;position:relative;top:4px}
 
-/* ===================== ABOUT (photo + text) ===================== */
-.about{padding:60px 0 100px}
-.about-grid{display:grid;grid-template-columns:280px 1fr;gap:clamp(40px,5vw,72px);align-items:start}
-.about-photo{width:100%;filter:grayscale(100%) contrast(1.05);transition:filter .6s}
-.about-photo:hover{filter:grayscale(0%)}
-.about-caption{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:10px;letter-spacing:.03em}
-.about-text p{font-size:15px;color:var(--dim);line-height:1.85;margin-bottom:16px}
-.about-text p:last-child{margin-bottom:0}
+/* ===================== SERVICES ===================== */
+.sv{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.sv h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;margin-bottom:48px}
+.sv-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2)}
+.sv-item{background:var(--white);padding:34px;transition:background .4s var(--ease)}
+.sv-item:hover{background:var(--bg)}
+.sv-item h3{font-family:var(--serif);font-size:23px;font-weight:400;margin-bottom:10px}
+.sv-item p{font-size:14px;color:var(--dim);line-height:1.8}
 
 /* ===================== 20n BAND ===================== */
-.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0}
 .band-grid{display:flex;align-items:center;justify-content:space-between;gap:48px}
 .band-content{flex:1;min-width:0}
-.band-head{margin-bottom:28px}
-.band-name{font-family:var(--serif);font-size:clamp(48px,9vw,88px);font-weight:400;letter-spacing:-.04em;line-height:.88}
-.band-tag{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.5vw,26px);color:var(--dim);margin-top:12px}
+.band-head{margin-bottom:24px}
+.band-name{font-family:var(--serif);font-size:clamp(30px,4.5vw,46px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
 .band-body{font-size:15px;color:var(--dim);line-height:1.85;max-width:640px;margin-bottom:28px}
 .band-foot{margin-top:0}
-.band-viz{flex-shrink:0;width:200px}
+.band-viz{flex-shrink:0;width:180px}
 .band-viz img{width:100%;mix-blend-mode:multiply;opacity:.8;-webkit-user-drag:none;user-select:none;pointer-events:none}
 .arr{font-family:var(--mono);font-size:13px;font-weight:500;display:inline-block;transition:transform .15s}
 .arr:hover{transform:translateX(4px)}
@@ -111,6 +137,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .cl{display:flex;gap:20px;flex-wrap:wrap}
 .cl a{font-family:var(--mono);font-size:12px;color:var(--muted);transition:color .15s}
 .cl a:hover{color:var(--text)}
+.ct-alt{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:28px}
 
 /* ===================== PROJECTS ===================== */
 .projects{padding:80px 0 60px}
@@ -122,11 +149,20 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .pj-date{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.03em;white-space:nowrap}
 .pj-desc{font-size:15px;color:var(--dim);line-height:1.8;max-width:720px}
 .pj-link{margin-top:8px}
+.pj-feat{background:var(--white);border:1px solid var(--line);padding:38px;margin-bottom:8px}
+.pj-feat:last-child{border-bottom:1px solid var(--line)}
+.pj-feat .pj-name{font-size:clamp(24px,3.4vw,36px)}
+.pj-tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--text);padding:3px 10px;display:inline-block;margin-bottom:16px}
+.pj-sub{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:52px 0 10px}
 
 /* ===================== TIMELINE ===================== */
 .tl{padding:80px 0}
-.tl-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,5vw,64px)}
-.tl-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;position:sticky;top:90px}
+.tl-grid{display:grid;grid-template-columns:280px 1fr;gap:clamp(32px,5vw,64px)}
+.tl-left{position:sticky;top:90px;align-self:start}
+.tl-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;margin-bottom:28px}
+.about-photo{width:100%;filter:grayscale(100%) contrast(1.05);transition:filter .7s var(--ease),transform .7s var(--ease)}
+.about-photo:hover{filter:grayscale(0%) contrast(1.05);transform:scale(1.02)}
+.about-caption{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:10px;letter-spacing:.03em}
 .ti{padding:18px 0;border-bottom:1px solid var(--line2)}
 .ti:first-child{border-top:1px solid var(--line2)}
 .ti-yr{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.03em;margin-bottom:3px;text-transform:uppercase}
@@ -142,6 +178,12 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .sg-t{display:flex;flex-wrap:wrap;gap:5px}
 .st{font-family:var(--mono);font-size:11px;padding:5px 12px;border:1px solid var(--line);color:var(--dim);transition:border-color .15s,color .15s}
 .st:hover{border-color:var(--text);color:var(--text)}
+
+/* ===================== FOUNDATIONS ===================== */
+.fnd{padding:64px 0 72px}
+.fnd h3{font-family:var(--serif);font-size:22px;font-weight:400;margin-bottom:4px}
+.fnd-intro{font-size:14px;color:var(--muted);margin-bottom:24px}
+.fnd-list{max-width:720px}
 .rf{display:block;padding:12px 0;border-bottom:1px solid var(--line2);transition:padding-left .3s cubic-bezier(.19,1,.22,1)}
 .rf:first-child{border-top:1px solid var(--line2)}
 .rf:hover{padding-left:8px}
@@ -154,13 +196,6 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .stmt blockquote{font-family:var(--serif);font-size:clamp(20px,3.2vw,36px);line-height:1.35;max-width:720px;margin:0 auto;font-weight:400}
 .stmt .at{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:16px}
 
-/* ===================== FREELANCE ===================== */
-.fl{padding:48px 0 24px;border-top:1px solid var(--line2)}
-.fl h3{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,28px);font-weight:400;margin-bottom:12px}
-.fl p{font-size:14px;color:var(--dim);line-height:1.75;max-width:560px}
-.fl a{font-family:var(--mono);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:1px;transition:border-color .15s}
-.fl a:hover{border-color:var(--text)}
-
 footer{border-top:1px solid var(--line);padding:24px 0}
 footer .w{display:flex;justify-content:space-between}
 footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
@@ -171,17 +206,19 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* ===================== RESPONSIVE ===================== */
 @media(max-width:768px){
-  .about-grid{grid-template-columns:200px 1fr;gap:28px}
-  .band-tag{margin-top:8px}
+  .sv-grid{grid-template-columns:1fr}
   .band-viz{display:none}
   .pj-top{flex-direction:column;gap:2px}
+  .pj-feat{padding:26px}
   .tl-grid{grid-template-columns:1fr}
-  .tl-title{position:static;margin-bottom:24px}
+  .tl-left{position:static;margin-bottom:24px}
+  .about-photo{max-width:220px}
   .sb .w{grid-template-columns:1fr}
   .ct h2,.ct>div>p{text-align:center}
   .ct>div>p{margin-left:auto;margin-right:auto}
   .ce{display:block;text-align:center}
   .cl{justify-content:center}
+  .ct-alt{text-align:center}
 }
 @media(max-width:480px){
   .w{width:84%}
@@ -189,11 +226,11 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
   .hero{padding:140px 0 60px}
   .hero .w{flex-direction:column;align-items:flex-start}
   .hero-links{padding-bottom:0;margin-top:8px}
-  .about-grid{grid-template-columns:1fr;text-align:center}
+  .hero-btns{width:100%}
+  .hero-btns .btn{flex:1;text-align:center}
   .about-photo{max-width:200px;margin:0 auto}
   .about-caption{text-align:center}
-  .about-text p{text-align:left}
-  .band-stats{grid-template-columns:1fr 1fr}
+  .tl-left{text-align:center}
 }
 
 /* ===================== ANIMATIONS ===================== */
@@ -207,14 +244,17 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* --- HERO --- stagger with blur dissolve */
 .hero .w.rv{opacity:1!important;transform:none!important;filter:none!important}
-.hero h1,.hero .hero-sub,.hero .hero-meta,.hero .hero-links{
+.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-btns,.hero .hero-meta,.hero .hero-links{
   opacity:0;transform:translateY(50px);filter:blur(6px);
   animation:heroIn 1s var(--ease) forwards;
 }
 .hero h1{animation-delay:.05s}
-.hero .hero-sub{animation-delay:.2s}
-.hero .hero-meta{animation-delay:.4s}
-.hero .hero-links{animation-delay:.55s}
+.hero .hero-alias{animation-delay:.15s}
+.hero .hero-sub{animation-delay:.25s}
+.hero .hero-desc{animation-delay:.35s}
+.hero .hero-btns{animation-delay:.45s}
+.hero .hero-meta{animation-delay:.55s}
+.hero .hero-links{animation-delay:.65s}
 @keyframes heroIn{to{opacity:1;transform:translateY(0);filter:blur(0)}}
 
 /* --- TEXT CLIP REVEAL --- for large headings entering viewport */
@@ -225,10 +265,6 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 /* --- NAV --- */
 nav{border-bottom:1px solid transparent;transition:background .5s var(--ease),backdrop-filter .5s,border-color .5s var(--ease)}
 nav.s{border-bottom-color:var(--line)}
-
-/* --- PHOTO --- grayscale dissolve + gentle scale */
-.about-photo{transition:filter .7s var(--ease),transform .7s var(--ease)}
-.about-photo:hover{filter:grayscale(0%) contrast(1.05);transform:scale(1.02)}
 
 /* --- BAND "20n" --- slide up from behind mask */
 .band-name{overflow:hidden;display:block}
@@ -245,6 +281,8 @@ nav.s{border-bottom-color:var(--line)}
 .pj:hover .pj-desc{color:var(--text)}
 .pj .arr{transition:transform .4s var(--ease)}
 .pj:hover .arr{transform:translateX(6px)}
+.pj-feat::after{display:none}
+.pj-feat:hover .pj-name{transform:none;letter-spacing:0}
 
 /* --- LINKS --- underline grows from left */
 .arr{position:relative}
@@ -301,22 +339,28 @@ nav.s{border-bottom-color:var(--line)}
 /* ===================== REDUCED MOTION ===================== */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01s!important}
-  .rv,.hero h1,.hero .hero-sub,.hero .hero-meta,.hero .hero-links,.ti,.band-name-text,.clip-inner{opacity:1!important;transform:none!important;filter:none!important}
+  .rv,.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-btns,.hero .hero-meta,.hero .hero-links,.ti,.band-name-text,.clip-inner{opacity:1!important;transform:none!important;filter:none!important}
 }
 </style>
 </head>
 <body>
 
 <div class="scroll-bar" aria-hidden="true"></div>
-<nav><div class="w"><a href="#" class="nl">Nick Halton</a><div class="nr"><a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="cta">Get in touch</a></div></div></nav>
+<nav><div class="w"><a href="#" class="nl">Nicolas Philippe</a><div class="nr"><a href="#services">Services</a><a href="#missions">Missions</a><a href="#contact" class="cta">Me contacter</a></div></div></nav>
 
-<!-- HERO : texte gauche, icônes droite -->
+<!-- HERO -->
 <section class="hero">
   <div class="w rv">
     <div class="hero-text">
-      <h1>Nick Halton</h1>
-      <div class="hero-sub">Building the universal brain for robots.</div>
-      <div class="hero-meta">Nick Halton &middot; born Nicolas Philippe &middot; 19 &middot; Paris &middot; Founder, 20n Research Laboratory</div>
+      <h1>Nicolas Philippe</h1>
+      <div class="hero-alias">Nick Halton en ligne</div>
+      <div class="hero-sub">Développeur freelance Python, Django et IA.</div>
+      <p class="hero-desc">Je conçois et je livre des systèmes en production, du back-end aux agents IA. Disponible immédiatement, full remote.</p>
+      <div class="hero-btns">
+        <a href="mailto:nick0@20n.dev" class="btn btn-p">Me contacter</a>
+        <a href="#services" class="btn btn-s">Voir mes services</a>
+      </div>
+      <div class="hero-meta">Strasbourg, France &middot; TJM 450&nbsp;&euro; &middot; Français natif, anglais professionnel</div>
     </div>
     <div class="hero-links">
       <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 00-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 011.84 1.24 2.56 2.56 0 003.5 1 2.56 2.56 0 01.76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 011.24-3.22 4.3 4.3 0 01.12-3.18s1-.32 3.3 1.23a11.38 11.38 0 016 0c2.28-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 01.12 3.18 4.64 4.64 0 011.23 3.22c0 4.61-2.8 5.63-5.48 5.92a2.86 2.86 0 01.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0012 .3"/></svg></a>
@@ -327,78 +371,87 @@ nav.s{border-bottom-color:var(--line)}
   </div>
 </section>
 
-<!-- ABOUT : photo portrait naturelle + bio -->
-<section class="about" id="about">
+<!-- SERVICES -->
+<section class="sv" id="services">
   <div class="w">
-    <div class="about-grid">
-      <div class="rv">
-        <img src="nick0.jpeg" alt="Nick Halton" class="about-photo">
-        <div class="about-caption">Paris, 2026</div>
+    <h2 class="rv clip-reveal"><span class="clip-inner">Services</span></h2>
+    <div class="sv-grid rv">
+      <div class="sv-item">
+        <h3>Back-end Python</h3>
+        <p>API REST en Django et FastAPI, PostgreSQL, architecture, tests et mise en production. Je reprends aussi des codebases existantes pour les fiabiliser et les faire évoluer.</p>
       </div>
-      <div class="about-text rv">
-        <p>Nick Halton, born Nicolas Philippe, is a nineteen year old self-taught engineer from Alsace in the east of France. He grew up in competitive swimming for twelve years, starting at age six. Early mornings, cold water, the kind of routine that wires discipline into your nervous system before you even understand what discipline means.</p>
-        <p>He wrote his first line of code at sixteen. No teacher, no bootcamp, no engineering school. Python, then JavaScript, then cold calling businesses in his town to sell them websites while still in high school. At seventeen he launched a beauty brand that hit 12,000 TikTok followers in fifteen days. He built an autonomous AI agent capable of seeing and controlling a Mac like a human. He entered his first hackathon and took first place out of 150 participants.</p>
-        <p>Today he runs 20n Research Laboratory in Paris, where he is building a universal brain for robots: a single architecture grounded in theoretical neuroscience that can control any body without training. He is nineteen, self-taught, and going all in.</p>
+      <div class="sv-item">
+        <h3>Intégration d'IA et agents LLM</h3>
+        <p>J'intègre l'IA directement dans vos produits et vos process. Agents autonomes avec les API Claude et OpenAI, RAG sur vos données, tool use, garde-fous et industrialisation.</p>
+      </div>
+      <div class="sv-item">
+        <h3>Automatisations</h3>
+        <p>Connexion de vos outils entre eux via API et webhooks. Flux de données, CRM, scraping, workflows métier. Ce qui vous prend des heures chaque semaine peut tourner tout seul.</p>
+      </div>
+      <div class="sv-item">
+        <h3>Full stack et mobile</h3>
+        <p>Interfaces React et TypeScript, applications iOS en Swift et SwiftUI. De la maquette à l'App Store.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 20n FEATURED -->
-<section class="band" id="work">
+<!-- EN CE MOMENT -->
+<section class="projects" id="missions">
+  <div class="w">
+    <h2 class="rv clip-reveal"><span class="clip-inner">En ce moment</span></h2>
+
+    <div class="pj pj-feat rv">
+      <div class="pj-tag">Mission en cours</div>
+      <div class="pj-top"><span class="pj-name">CRM en production pour DATA MARKET</span><span class="pj-date">2026 &middot; en cours</span></div>
+      <p class="pj-desc">Développement et maintenance d'un CRM Django en production pour un client régulier. API REST avec Django REST Framework, PostgreSQL, moteur de recherche MeiliSearch, intégrations par webhooks, CI/CD sur DigitalOcean. Travail sur codebase existante avec tickets et revue de code. Pour le même client, missions robotique : conversion de modèles URDF et cinématique inverse pour la téléopération d'un bras robotique.</p>
+    </div>
+
+    <div class="pj-sub rv">Projets livrés</div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Friday</span><span class="pj-date">2025 &middot; 2026</span></div>
+      <p class="pj-desc">Un agent IA autonome sur macOS. Perception de l'écran par un modèle de vision de 82 millions de paramètres entraîné par mes soins, inférence en 46&nbsp;ms en local, contrôle du clavier et de la souris. Il ouvrait des applications, écrivait des emails et passait d'un outil à l'autre, seul, sans cloud. La preuve que je peux concevoir, entraîner et livrer un système d'IA complet, du modèle à l'interface.</p>
+      <div class="pj-link"><a href="friday" class="arr">Étude de cas &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">PAACT</span><span class="pj-date">2026</span></div>
+      <p class="pj-desc">Première place à Innov Hack Paris sur 150 participants, pour mon premier hackathon. De retour chez moi, j'ai conçu et publié l'application iOS complète en sept jours, en apprenant Swift et SwiftUI sur le tas. Ma vitesse d'exécution, mesurée.</p>
+      <div class="pj-link"><a href="paact" class="arr">Étude de cas &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Wattless + Eve</span><span class="pj-date">2026 &middot; Hack'Europe</span></div>
+      <p class="pj-desc">Construit pendant Hack'Europe à Paris-Saclay, l'un des plus grands hackathons étudiants d'Europe. Wattless suivait les dépenses GPU et les émissions carbone sur plusieurs fournisseurs cloud. Eve, posée dessus, transformait une description en langage naturel en modèle d'IA déployé et supervisé. J'ai tenu le front-end et le back-end avec William Miserolle.</p>
+      <div class="pj-link"><a href="wattless" class="arr">Étude de cas &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">GlowGum</span><span class="pj-date">2025</span></div>
+      <p class="pj-desc">Une marque e-commerce montée seul : fournisseurs, packaging, boutique en ligne, et 12&nbsp;000 abonnés TikTok en quinze jours sans publicité. La preuve que je comprends le business de mes clients, pas seulement leur code.</p>
+      <div class="pj-link"><a href="glowgum" class="arr">Étude de cas &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Freelance web</span><span class="pj-date">depuis 2022</span></div>
+      <p class="pj-desc">Mes premiers clients à 16 ans, en démarchant les commerces de ma région. Prospection, négociation, conception, livraison. Le freelance n'est pas nouveau pour moi, c'est mon origine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 20n -->
+<section class="band">
   <div class="w">
     <div class="band-grid">
       <div class="band-content">
         <div class="band-head rv">
-          <div class="band-name"><span class="band-name-text">20n</span></div>
-          <div class="band-tag">The universal brain for robots.</div>
+          <div class="band-name"><span class="band-name-text">20n, mon laboratoire de recherche</span></div>
         </div>
-        <p class="band-body rv">Most robotics labs train one model per task, burn millions of GPU hours, and still produce controllers that break the moment something unexpected happens. 20n takes a different route. One brain, inspired by how biological nervous systems actually work, that adapts to any robot body in real time. No training phase, no cloud, no reward function. Runs on a laptop CPU with no GPU. Validated across multiple morphologies in simulation with zero code changes between bodies. The science comes from Karl Friston's Free Energy Principle, Active Inference, and the homeokinesis work of Der and Martius.</p>
-        <div class="band-foot rv"><a href="20n" class="arr">Deep dive &rarr;</a></div>
+        <p class="band-body rv">En parallèle de mes missions, je mène 20n, un projet de recherche personnel en robotique : une architecture de contrôle moteur inspirée des neurosciences, testée en simulation sur plusieurs morphologies de robots dans MuJoCo. C'est mon terrain d'entraînement le plus exigeant : simulation physique, PyTorch, pipelines d'expérimentation, rigueur scientifique. Tout ce que j'y apprends se retrouve dans le travail que je livre à mes clients.</p>
+        <div class="band-foot rv"><a href="20n" class="arr">En savoir plus &rarr;</a></div>
       </div>
-      <div class="band-viz rv"><img src="brain-ascii.gif" alt="Brain visualization" draggable="false" oncontextmenu="return false"></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section class="projects">
-  <div class="w">
-    <h2 class="rv clip-reveal"><span class="clip-inner">Selected work</span></h2>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">20n</span><span class="pj-date">January 2026 &middot; present</span></div>
-      <p class="pj-desc">A single AI architecture that can control any robot body without training. Runs on a laptop CPU with no GPU. Validated across multiple morphologies in simulation.</p>
-      <div class="pj-link"><a href="20n" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">PAACT</span><span class="pj-date">January &middot; February 2026</span></div>
-      <p class="pj-desc">Won first place at Innov Hack Paris among 150 participants. First hackathon ever. Went home and shipped the full iOS app in seven days. The idea: you bet real money on your goals, and if you fail, you pay. Built in Swift and SwiftUI from scratch, having never touched the language before.</p>
-      <div class="pj-link"><a href="paact" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Friday</span><span class="pj-date">September 2025 &middot; January 2026</span></div>
-      <p class="pj-desc">An AI that could see a Mac screen and operate it like a human. No API shortcuts, no cloud, everything on device. It opened apps, wrote emails, built presentations, and switched between tools on its own. The project that proved a brain could perceive and act on an environment in real time, and the direct ancestor of 20n.</p>
-      <div class="pj-link"><a href="friday" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Wattless + Eve</span><span class="pj-date">February 2026 &middot; Hack'Europe</span></div>
-      <p class="pj-desc">Built during Hack'Europe at Paris Saclay, one of Europe's largest student hackathons. Wattless tracked GPU spending and carbon emissions across cloud providers. Eve sat on top of it: describe the AI model you want in plain English, and she handles the rest, from code generation to deployment to monitoring. I handled the frontend and backend together with William Miserolle.</p>
-      <div class="pj-link"><a href="wattless" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">GlowGum</span><span class="pj-date">March &middot; June 2025</span></div>
-      <p class="pj-desc">A chewing gum that takes care of your skin. Built the brand, sourced suppliers, designed packaging, launched e-commerce, and ran the TikTok from zero to 12,000 followers in fifteen days. No paid ads, no agency, no technical skills involved. Pure business from scratch.</p>
-      <div class="pj-link"><a href="glowgum" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Freelance Web</span><span class="pj-date">2023 &middot; 2024</span></div>
-      <p class="pj-desc">First real business. At sixteen, cold calling local shops in Alsace to sell them websites. Learned to prospect, negotiate, design, build, and deliver, all while still in high school.</p>
+      <div class="band-viz rv"><img src="brain-ascii.gif" alt="Visualisation" draggable="false" oncontextmenu="return false"></div>
     </div>
   </div>
 </section>
@@ -407,12 +460,17 @@ nav.s{border-bottom-color:var(--line)}
 <section class="tl">
   <div class="w">
     <div class="tl-grid">
-      <h2 class="tl-title rv">Backstory</h2>
+      <div class="tl-left rv">
+        <h2 class="tl-title">Parcours</h2>
+        <img src="nick0.jpeg" alt="Nicolas Philippe" class="about-photo">
+        <div class="about-caption">Strasbourg, 2026</div>
+      </div>
       <div class="rv">
-        <div class="ti"><div class="ti-yr">2012 &middot; 2024</div><h4>Competitive swimming</h4><p>Twelve years in the pool since age six. Early mornings, cold water, and the discipline that comes from showing up every single day.</p></div>
-        <div class="ti"><div class="ti-yr">2020</div><h4>Started coding</h4><p>Picked up programming during Covid at fourteen. Locked in a room with a laptop, taught himself Python by building trading bots. The kind of obsession that never went away.</p></div>
-        <div class="ti"><div class="ti-yr">2025</div><h4>Dropped out at 19</h4><p>Left school to go all in on research. No degree, no backup plan. Just a conviction that the work mattered more than the diploma.</p></div>
-        <div class="ti"><div class="ti-yr">Now</div><h4>All in on 20n</h4><p>I dropped out at nineteen to work on 20n full time. I spend my days building a brain architecture for robots and I enter every hackathon I can find. The rest, I figure out as it comes.</p></div>
+        <div class="ti"><div class="ti-yr">2012 &middot; 2024</div><h4>Natation de compétition</h4><p>Douze ans de bassin, depuis mes six ans. Les réveils avant l'aube, l'eau froide, la discipline d'être là chaque jour.</p></div>
+        <div class="ti"><div class="ti-yr">2020</div><h4>Premières lignes de code</h4><p>J'ai commencé à programmer à quatorze ans, pendant le Covid. Seul avec un ordinateur portable, j'ai appris Python en construisant des bots de trading. L'obsession n'est jamais partie.</p></div>
+        <div class="ti"><div class="ti-yr">2022</div><h4>Premiers clients web</h4><p>À seize ans, encore au lycée, je démarchais les commerces de ma région pour leur vendre des sites. Prospection, négociation, conception, livraison.</p></div>
+        <div class="ti"><div class="ti-yr">2025</div><h4>Arrêt des études</h4><p>J'ai arrêté les études à dix-neuf ans pour tout miser sur le code et la recherche. La même année, mes travaux m'ont valu une invitation dans la hacker house d'une startup Y Combinator et à Stripe Sessions.</p></div>
+        <div class="ti"><div class="ti-yr">Aujourd'hui</div><h4>Freelance à plein temps</h4><p>J'ai vingt ans. Je livre des missions en freelance à plein temps et je poursuis mes recherches avec 20n en parallèle. Le reste, je l'apprends en route.</p></div>
       </div>
     </div>
   </div>
@@ -423,13 +481,44 @@ nav.s{border-bottom-color:var(--line)}
   <div class="w">
     <div class="sc rv">
       <h3>Stack</h3>
-      <div class="sg"><div class="sg-l">AI &amp; Robotics</div><div class="sg-t"><span class="st">Active Inference</span><span class="st">PyTorch</span><span class="st">MuJoCo</span><span class="st">RL</span></div></div>
-      <div class="sg"><div class="sg-l">Languages</div><div class="sg-t"><span class="st">Python</span><span class="st">Swift</span><span class="st">JavaScript</span><span class="st">TypeScript</span></div></div>
-      <div class="sg"><div class="sg-l">Web &amp; Infra</div><div class="sg-t"><span class="st">React</span><span class="st">Node.js</span><span class="st">Docker</span><span class="st">Linux</span><span class="st">Git</span></div></div>
-      <div class="sg"><div class="sg-l">Mobile</div><div class="sg-t"><span class="st">SwiftUI</span><span class="st">Core Data</span><span class="st">Xcode</span></div></div>
+      <div class="sg"><div class="sg-l">Back-end</div><div class="sg-t"><span class="st">Python</span><span class="st">Django</span><span class="st">FastAPI</span><span class="st">PostgreSQL</span><span class="st">REST API</span><span class="st">Pipelines de données</span></div></div>
+      <div class="sg"><div class="sg-l">IA</div><div class="sg-t"><span class="st">PyTorch</span><span class="st">LLM et agents</span><span class="st">Computer vision</span><span class="st">MuJoCo</span></div></div>
     </div>
     <div class="sc rv">
-      <h3>Foundations</h3>
+      <h3>&nbsp;</h3>
+      <div class="sg"><div class="sg-l">Web et mobile</div><div class="sg-t"><span class="st">React</span><span class="st">Next.js</span><span class="st">TypeScript</span><span class="st">Swift</span><span class="st">SwiftUI</span></div></div>
+      <div class="sg"><div class="sg-l">Infra</div><div class="sg-t"><span class="st">Docker</span><span class="st">CI/CD</span><span class="st">Linux</span><span class="st">Git</span><span class="st">AWS</span><span class="st">GCP</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="stmt">
+  <div class="w rv">
+    <blockquote>J'ai tout appris seul. J'ai construit des choses que personne ne m'avait demandées. J'ai vingt ans et je sais exactement à quoi je veux passer ma vie.</blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="ct" id="contact">
+  <div class="w rv">
+    <h2>Un projet à livrer&nbsp;?</h2>
+    <p>Décrivez-moi votre besoin en quelques lignes, je réponds vite et je vous dis franchement si je suis le bon profil pour le faire.</p>
+    <a href="mailto:nick0@20n.dev" class="ce">nick0@20n.dev</a>
+    <div class="cl">
+      <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="ct-alt">Chercheur, builder ou simplement curieux de 20n, écrivez-moi aussi.</p>
+  </div>
+</section>
+
+<!-- FONDATIONS -->
+<section class="fnd">
+  <div class="w rv">
+    <h3>Fondations</h3>
+    <p class="fnd-intro">Les travaux qui guident ma recherche.</p>
+    <div class="fnd-list">
       <a href="https://doi.org/10.1038/nrn2787" target="_blank" rel="noopener" class="rf"><h4>Friston, K. (2010)</h4><span>The free-energy principle: a unified brain theory? &middot; Nature Reviews Neuroscience</span></a>
       <a href="https://doi.org/10.1162/NECO_a_00912" target="_blank" rel="noopener" class="rf"><h4>Friston, K. et al. (2017)</h4><span>Active Inference: A Process Theory &middot; Neural Computation</span></a>
       <a href="https://mitpress.mit.edu/9780262045353/" target="_blank" rel="noopener" class="rf"><h4>Parr, Pezzulo &amp; Friston (2022)</h4><span>Active Inference: The Free Energy Principle in Mind, Brain, and Behavior &middot; MIT Press</span></a>
@@ -439,36 +528,7 @@ nav.s{border-bottom-color:var(--line)}
   </div>
 </section>
 
-<!-- STATEMENT -->
-<section class="stmt">
-  <div class="w rv">
-    <blockquote>I taught myself everything. I built things nobody asked me to build. I failed at some and shipped others. I am nineteen and I know exactly what I want to spend the rest of my life working on.</blockquote>
-  </div>
-</section>
-
-<!-- FREELANCE -->
-<section class="fl">
-  <div class="w rv">
-    <h3>Freelance</h3>
-    <p>I take a limited number of freelance engineering missions to fund 20n. Full stack, AI integration, mobile, automation. Remote from Paris, contractor billing in EUR or USD. Reach out at <a href="mailto:nick0@20n.dev">nick0@20n.dev</a>.</p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="ct" id="contact">
-  <div class="w rv">
-    <h2>Let's talk.</h2>
-    <p>Whether you are an investor, a researcher, a fellow builder, or just someone who thinks this is interesting. I always reply.</p>
-    <a href="mailto:nick0@20n.dev" class="ce">nick0@20n.dev</a>
-    <div class="cl">
-      <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://20n.dev" target="_blank" rel="noopener">20n.dev</a>
-    </div>
-  </div>
-</section>
-
-<footer><div class="w"><span>Nick Halton &copy; 2026</span><span>Paris, France</span></div></footer>
+<footer><div class="w"><span>Nicolas Philippe &copy; 2026</span><span>Strasbourg, France &middot; full remote</span></div></footer>
 
 <script>
 (function(){
