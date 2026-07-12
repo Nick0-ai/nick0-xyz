@@ -67,7 +67,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 
 /* ===================== HERO ===================== */
 .hero{padding:170px 0 90px}
-.hero .w{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hero .w{display:flex;align-items:center;justify-content:space-between;gap:clamp(40px,6vw,80px)}
 .hero-text{flex:1;min-width:0}
 .hero h1{
   font-family:var(--serif);
@@ -77,8 +77,8 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
   margin-bottom:14px;
 }
 .hero-alias{
-  font-family:var(--mono);font-size:13px;
-  color:var(--muted);letter-spacing:.04em;
+  font-family:var(--mono);font-size:15px;
+  color:var(--dim);letter-spacing:.05em;
   margin-bottom:30px;
 }
 .hero-sub{
@@ -91,16 +91,21 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
   font-size:15px;color:var(--dim);line-height:1.8;
   max-width:520px;
 }
-.hero-btns{display:flex;gap:14px;margin:30px 0 20px;flex-wrap:wrap}
-.btn{font-family:var(--mono);font-size:13px;padding:12px 26px;border:1px solid var(--text);display:inline-block;transition:all .3s var(--ease)}
-.btn-p{background:var(--text);color:var(--bg)}
-.btn-p:hover{background:transparent;color:var(--text)}
-.btn-s:hover{background:var(--text);color:var(--bg);transform:translateY(-1px)}
+.hero-ctas{display:flex;gap:34px;margin:34px 0 26px;align-items:baseline;flex-wrap:wrap}
+.hlink{font-family:var(--mono);font-size:14px;font-weight:500;border-bottom:1px solid var(--text);padding-bottom:2px;transition:letter-spacing .4s var(--ease),opacity .3s}
+.hlink:hover{letter-spacing:.06em;opacity:.7}
+.hlink-s{color:var(--dim);border-bottom-color:var(--line)}
+.hlink-s:hover{color:var(--text)}
 .hero-meta{
-  font-family:var(--mono);font-size:13px;
-  color:var(--muted);letter-spacing:.02em;
+  font-family:var(--mono);font-size:11px;text-transform:uppercase;
+  color:var(--muted);letter-spacing:.08em;
 }
-.hero-links{display:flex;flex-direction:row;gap:36px;align-items:center;flex-shrink:0;padding-bottom:64px;margin-right:20px}
+.hero-right{display:flex;flex-direction:column;align-items:center;gap:26px;flex-shrink:0;width:300px}
+.hero-photo-frame{background:var(--white);border:1px solid var(--line);padding:12px 12px 14px;width:100%}
+.hero-photo{width:100%;filter:grayscale(100%) contrast(1.05);transition:filter .7s var(--ease)}
+.hero-photo-frame:hover .hero-photo{filter:grayscale(0%) contrast(1.05)}
+.hero-cap{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.03em;margin-top:10px;text-align:center}
+.hero-links{display:flex;flex-direction:row;gap:32px;align-items:center}
 .hero-links a{display:flex;align-items:center;justify-content:center;transition:opacity .3s var(--ease)}
 .hero-links a:hover{opacity:.5}
 .hero-links a svg{width:36px;height:36px;fill:var(--text)}
@@ -152,17 +157,14 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .pj-feat{background:var(--white);border:1px solid var(--line);padding:38px;margin-bottom:8px}
 .pj-feat:last-child{border-bottom:1px solid var(--line)}
 .pj-feat .pj-name{font-size:clamp(24px,3.4vw,36px)}
-.pj-tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--text);padding:3px 10px;display:inline-block;margin-bottom:16px}
+.pj-tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);display:inline-block;margin-bottom:14px}
+.pj-tag::before{content:'●';font-size:7px;vertical-align:2px;margin-right:8px}
 .pj-sub{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:52px 0 10px}
 
 /* ===================== TIMELINE ===================== */
 .tl{padding:80px 0}
-.tl-grid{display:grid;grid-template-columns:280px 1fr;gap:clamp(32px,5vw,64px)}
-.tl-left{position:sticky;top:90px;align-self:start}
-.tl-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;margin-bottom:28px}
-.about-photo{width:100%;filter:grayscale(100%) contrast(1.05);transition:filter .7s var(--ease),transform .7s var(--ease)}
-.about-photo:hover{filter:grayscale(0%) contrast(1.05);transform:scale(1.02)}
-.about-caption{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:10px;letter-spacing:.03em}
+.tl-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,5vw,64px)}
+.tl-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;position:sticky;top:90px}
 .ti{padding:18px 0;border-bottom:1px solid var(--line2)}
 .ti:first-child{border-top:1px solid var(--line2)}
 .ti-yr{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.03em;margin-bottom:3px;text-transform:uppercase}
@@ -208,11 +210,11 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 @media(max-width:768px){
   .sv-grid{grid-template-columns:1fr}
   .band-viz{display:none}
+  .hero-right{width:230px}
   .pj-top{flex-direction:column;gap:2px}
   .pj-feat{padding:26px}
   .tl-grid{grid-template-columns:1fr}
-  .tl-left{position:static;margin-bottom:24px}
-  .about-photo{max-width:220px}
+  .tl-title{position:static;margin-bottom:24px}
   .sb .w{grid-template-columns:1fr}
   .ct h2,.ct>div>p{text-align:center}
   .ct>div>p{margin-left:auto;margin-right:auto}
@@ -225,12 +227,7 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
   .nr a:not(.cta){display:none}
   .hero{padding:140px 0 60px}
   .hero .w{flex-direction:column;align-items:flex-start}
-  .hero-links{padding-bottom:0;margin-top:8px}
-  .hero-btns{width:100%}
-  .hero-btns .btn{flex:1;text-align:center}
-  .about-photo{max-width:200px;margin:0 auto}
-  .about-caption{text-align:center}
-  .tl-left{text-align:center}
+  .hero-right{width:100%;max-width:280px;margin:24px auto 0}
 }
 
 /* ===================== ANIMATIONS ===================== */
@@ -244,7 +241,7 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* --- HERO --- stagger with blur dissolve */
 .hero .w.rv{opacity:1!important;transform:none!important;filter:none!important}
-.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-btns,.hero .hero-meta,.hero .hero-links{
+.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-ctas,.hero .hero-meta,.hero .hero-right{
   opacity:0;transform:translateY(50px);filter:blur(6px);
   animation:heroIn 1s var(--ease) forwards;
 }
@@ -252,9 +249,9 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 .hero .hero-alias{animation-delay:.15s}
 .hero .hero-sub{animation-delay:.25s}
 .hero .hero-desc{animation-delay:.35s}
-.hero .hero-btns{animation-delay:.45s}
+.hero .hero-ctas{animation-delay:.45s}
 .hero .hero-meta{animation-delay:.55s}
-.hero .hero-links{animation-delay:.65s}
+.hero .hero-right{animation-delay:.65s}
 @keyframes heroIn{to{opacity:1;transform:translateY(0);filter:blur(0)}}
 
 /* --- TEXT CLIP REVEAL --- for large headings entering viewport */
@@ -339,7 +336,7 @@ nav.s{border-bottom-color:var(--line)}
 /* ===================== REDUCED MOTION ===================== */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01s!important}
-  .rv,.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-btns,.hero .hero-meta,.hero .hero-links,.ti,.band-name-text,.clip-inner{opacity:1!important;transform:none!important;filter:none!important}
+  .rv,.hero h1,.hero .hero-alias,.hero .hero-sub,.hero .hero-desc,.hero .hero-ctas,.hero .hero-meta,.hero .hero-right,.ti,.band-name-text,.clip-inner{opacity:1!important;transform:none!important;filter:none!important}
 }
 </style>
 </head>
@@ -356,17 +353,23 @@ nav.s{border-bottom-color:var(--line)}
       <div class="hero-alias">Nick Halton en ligne</div>
       <div class="hero-sub">Développeur freelance Python, Django et IA.</div>
       <p class="hero-desc">Je conçois et je livre des systèmes en production, du back-end aux agents IA. Disponible immédiatement, full remote.</p>
-      <div class="hero-btns">
-        <a href="mailto:nick0@20n.dev" class="btn btn-p">Me contacter</a>
-        <a href="#services" class="btn btn-s">Voir mes services</a>
+      <div class="hero-ctas">
+        <a href="mailto:nick0@20n.dev" class="hlink">Me contacter &rarr;</a>
+        <a href="#services" class="hlink hlink-s">Voir mes services &darr;</a>
       </div>
       <div class="hero-meta">Strasbourg, France &middot; TJM 450&nbsp;&euro; &middot; Français natif, anglais professionnel</div>
+    </div>
+    <div class="hero-right">
+    <div class="hero-photo-frame">
+      <img src="nick0.jpeg" alt="Nicolas Philippe" class="hero-photo">
+      <div class="hero-cap">Strasbourg, 2026</div>
     </div>
     <div class="hero-links">
       <a href="https://github.com/Nick0-ai" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 00-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 011.84 1.24 2.56 2.56 0 003.5 1 2.56 2.56 0 01.76-1.6c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 011.24-3.22 4.3 4.3 0 01.12-3.18s1-.32 3.3 1.23a11.38 11.38 0 016 0c2.28-1.55 3.29-1.23 3.29-1.23a4.3 4.3 0 01.12 3.18 4.64 4.64 0 011.23 3.22c0 4.61-2.8 5.63-5.48 5.92a2.86 2.86 0 01.82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0012 .3"/></svg></a>
       <a href="https://x.com/Nick0_xyz" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
       <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.74 3.74 0 013.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11-.01-4.13 2.06 2.06 0 01.01 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 000 1.73v20.54A1.75 1.75 0 001.77 24h20.45A1.76 1.76 0 0024 22.27V1.73A1.76 1.76 0 0022.22 0z"/></svg></a>
       <a href="https://20n.dev" target="_blank" rel="noopener" aria-label="20n"><img src="20n-logo.png" alt="20n" class="ico-20n"></a>
+    </div>
     </div>
   </div>
 </section>
@@ -460,11 +463,7 @@ nav.s{border-bottom-color:var(--line)}
 <section class="tl">
   <div class="w">
     <div class="tl-grid">
-      <div class="tl-left rv">
-        <h2 class="tl-title">Parcours</h2>
-        <img src="nick0.jpeg" alt="Nicolas Philippe" class="about-photo">
-        <div class="about-caption">Strasbourg, 2026</div>
-      </div>
+      <h2 class="tl-title rv">Parcours</h2>
       <div class="rv">
         <div class="ti"><div class="ti-yr">2012 &middot; 2024</div><h4>Natation de compétition</h4><p>Douze ans de bassin, depuis mes six ans. Les réveils avant l'aube, l'eau froide, la discipline d'être là chaque jour.</p></div>
         <div class="ti"><div class="ti-yr">2020</div><h4>Premières lignes de code</h4><p>J'ai commencé à programmer à quatorze ans, pendant le Covid. Seul avec un ordinateur portable, j'ai appris Python en construisant des bots de trading. L'obsession n'est jamais partie.</p></div>
