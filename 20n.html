@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>20n Research Laboratory · Nick0</title>
-<meta name="description" content="20n construit un cerveau artificiel universel pour les robots. Un cerveau, n'importe quel corps, zéro entraînement, pas de GPU. Fondé par Nicolas Philippe. Basé sur l'Active Inference et le Free Energy Principle.">
+<meta name="description" content="20n construit un cerveau artificiel universel pour les robots. Une seule architecture, plusieurs corps déjà pilotés en simulation, sans GPU. Fondé par Nicolas Philippe. Inspiré de l'Active Inference et du Free Energy Principle.">
 <meta property="og:title" content="20n Research Laboratory · Nick0">
-<meta property="og:description" content="Le cerveau universel pour les robots. Une architecture, n'importe quel corps, zéro entraînement. Tourne sur le CPU d'un portable, sans GPU.">
+<meta property="og:description" content="Le cerveau universel pour les robots. Une seule architecture, plusieurs corps déjà pilotés en simulation, sur le CPU d'un portable.">
 <meta property="og:type" content="article">
 <link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/20n">
 <link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/20n">
@@ -128,6 +128,7 @@ footer{text-align:center;padding:64px 48px 40px;border-top:1px solid #f0f0f0;mar
 footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 
 /* RESPONSIVE */
+.nav-links .nav-cta{color:#fff}
 @media(max-width:768px){
 nav{padding:0 20px}
 .page{padding:0 20px}
@@ -143,6 +144,16 @@ section{padding:60px 0 0}
 }
 @media(max-width:480px){
 .hero h1{font-size:32px}
+.nav-back,.nav-links a{white-space:nowrap}
+.nav-links{gap:14px}
+.nav-links>a:not(.nav-cta){display:none}
+.bench-table,.bench-table tbody,.bench-table tr{display:block}
+.bench-table thead{display:none}
+.bench-table tr{padding:14px 16px;border-bottom:1px solid #f0f0f0}
+.bench-table tbody tr:last-child{border-bottom:none}
+.bench-table td{display:flex;justify-content:space-between;gap:20px;padding:3px 0;border:none;text-align:right}
+.bench-table td:first-child{font-size:15px;padding-bottom:6px}
+.bench-table td[data-l]::before{content:attr(data-l);color:#999;font-family:'DM Mono',monospace;font-size:11px;text-align:left}
 .metrics{grid-template-columns:1fr 1fr}
 }
 
@@ -158,7 +169,7 @@ section{padding:60px 0 0}
 <div class="nav-links">
 <span class="langsw"><a href="/20n" aria-label="Français" lang="fr" class="on">🇫🇷</a><a href="/en/20n" aria-label="English" lang="en">🇬🇧</a></span>
 <a href="https://20n.dev" target="_blank">20n.dev</a>
-<a href="https://github.com/Nick0-ai/20n" target="_blank">GitHub</a>
+<a href="https://youtu.be/HqdzPdKhQFQ" target="_blank" rel="noopener">Démo</a>
 <a href="mailto:nick0@20n.dev" class="nav-cta">Me contacter</a>
 </div>
 </nav>
@@ -185,10 +196,10 @@ section{padding:60px 0 0}
 </div>
 <div class="hero-meta-item">
 <span class="hero-meta-label">Phase</span>
-<span class="hero-meta-value">Recherche / Prototype</span>
+<span class="hero-meta-value">Recherche en simulation</span>
 </div>
 </div>
-<p class="hero-intro">20n construit un seul cerveau artificiel capable de contrôler n'importe quel corps de robot. Zéro entraînement, pas de cloud, tourne sur le CPU d'un portable, sans GPU. Construit sur l'Active Inference et le Free Energy Principle.</p>
+<p class="hero-intro">20n construit un seul cerveau artificiel, capable d'habiter n'importe quel corps de robot et d'apprendre à s'en servir. L'architecture s'inspire de l'Active Inference et du Free Energy Principle. Elle tourne sur le CPU d'un portable, sans cloud et sans GPU.</p>
 </div>
 </section>
 
@@ -199,8 +210,8 @@ section{padding:60px 0 0}
 <div class="reveal">
 <div class="section-label">01 · Le problème</div>
 <div class="prose">
-<p>L'industrie de la robotique a dépensé plus de 20 milliards de dollars pour construire des robots à usage général. Résultat : rien n'est déployé à grande échelle. Chaque robot actuel utilise un modèle par tâche. Chaque compétence demande des millions d'heures de GPU. Les contrôleurs cassent dès qu'ils rencontrent une situation absente de leurs données d'entraînement. Ce n'est pas un problème de calcul. C'est un problème d'architecture. L'industrie construit des spécialistes étroits et tente de les assembler en quelque chose de général. Cette approche a un plafond, et il est atteint.</p>
-<p>Personne n'a construit un cerveau qui fonctionne sur des corps de robots différents. Un cerveau qu'on peut placer dans un bipède, un quadrupède ou un humanoïde à 17 articulations, et qui se débrouille seul. Le deep reinforcement learning n'a jamais été conçu pour ça. Il maximise un signal de récompense dans un environnement fixe. C'est un objectif fondamentalement différent de celui de construire un système qui s'adapte à n'importe quel corps dans n'importe quelle situation.</p>
+<p>Un robot sait déjà faire des choses impressionnantes, à condition d'avoir été entraîné pour. Il faut pour cela d'énormes quantités de données, de simulation et de calcul, et le résultat reste fragile dès que la situation s'éloigne de ce qu'il a vu. Les modèles les plus récents commencent à passer d'un corps à l'autre, mais ils y arrivent en apprenant à l'avance sur toujours plus de données.</p>
+<p>Un animal fait autrement. Il naît dans un corps qu'il ne connaît pas et il apprend à s'en servir en le bougeant. 20n part de cette question : peut-on construire un cerveau artificiel qui découvre son propre corps, quel que soit ce corps ?</p>
 </div>
 </div>
 </section>
@@ -210,15 +221,12 @@ section{padding:60px 0 0}
 <!-- THE SOLUTION -->
 <section>
 <div class="reveal">
-<div class="section-label">02 · La solution</div>
+<div class="section-label">02 · L'idée</div>
 <div class="prose">
-<p>L'affirmation centrale est simple. Un cerveau, un seul jeu de paramètres, n'importe quel corps de robot. On le place, il apprend à bouger. Il apprend la physique de son propre corps en temps réel, construit un modèle du monde à la volée, et choisit ses actions en prédisant le futur pour retenir la trajectoire qui minimise l'incertitude.</p>
-<p>L'architecture repose sur deux idées : l'<strong>Active Inference</strong> (le cadre de Karl Friston qui décrit comment les cerveaux biologiques minimisent la surprise) et l'<strong>homeokinesis</strong> (le principe de Der et Martius, une exploration auto-organisée par dynamique prédictive interne). Pas de réentraînement. Pas de fine tuning. On le place et ça marche.</p>
+<p>Un cerveau, une seule architecture, n'importe quel corps de robot. On le place dans un corps qu'il ne connaît pas. Il en apprend la physique en temps réel, construit un modèle de ce qu'il ressent, puis choisit ses actions en prédisant leurs conséquences.</p>
+<p>L'architecture repose sur deux idées : l'<strong>Active Inference</strong> (le cadre de Karl Friston qui décrit comment les cerveaux biologiques minimisent la surprise) et l'<strong>homeokinesis</strong> (le principe de Der et Martius, une exploration auto-organisée par dynamique prédictive interne).</p>
 </div>
 
-<div class="prose">
-<p>Pas de cloud. Pas de GPU. Pas de cluster. Le cerveau tourne entièrement sur le CPU d'un ordinateur portable.</p>
-</div>
 </div>
 </section>
 
@@ -229,7 +237,7 @@ section{padding:60px 0 0}
 <div class="reveal">
 <div class="section-label">03 · Architecture</div>
 <div class="prose">
-<p>Cinq couches, calquées sur le cerveau biologique, qui fonctionnent à des fréquences différentes. Chacune gère un niveau d'abstraction distinct. Elles communiquent verticalement par erreurs de prédiction, comme la hiérarchie néocorticale.</p>
+<p>Cinq couches, inspirées du cerveau biologique, qui fonctionnent à des fréquences différentes. Chacune gère un niveau d'abstraction distinct. Elles communiquent verticalement par erreurs de prédiction, comme la hiérarchie néocorticale.</p>
 </div>
 
 <div class="arch-layers">
@@ -245,33 +253,33 @@ Moelle épinière
 Cervelet
 <span class="arch-layer-freq">100 Hz</span>
 </div>
-<div class="arch-layer-desc">Modèle interne du corps par simulation directe. Prédit la position de chaque articulation 10 ms dans le futur. Prédiction fausse ? Correction immédiate. C'est ainsi que le cerveau apprend la physique d'un nouveau corps en quelques secondes, pas en quelques heures.</div>
+<div class="arch-layer-desc">Modèle interne du corps par simulation directe. Prédit la position de chaque articulation 10 ms dans le futur. Prédiction fausse ? Correction immédiate. C'est ainsi que le cerveau apprend la physique du corps dans lequel il se trouve.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
 Cortex
 <span class="arch-layer-freq">10 Hz</span>
 </div>
-<div class="arch-layer-desc">Modèle du monde. Apprend en ligne en minimisant l'énergie libre variationnelle (un substitut mathématique de l'erreur de prédiction). Pas de phase d'entraînement. Mise à jour continue à mesure que les données sensorielles arrivent. Un événement inattendu survient, l'erreur de prédiction se propage vers le bas, chaque couche s'ajuste.</div>
+<div class="arch-layer-desc">Modèle du monde. Apprend en ligne en minimisant l'énergie libre variationnelle (un substitut mathématique de l'erreur de prédiction). Il se met à jour en continu, à mesure que les données sensorielles arrivent. Un événement inattendu survient, l'erreur de prédiction se propage vers le bas, chaque couche s'ajuste.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
 Hippocampe
 <span class="arch-layer-freq">Épisodique</span>
 </div>
-<div class="arch-layer-desc">Mémoire épisodique. Stocke les expériences sensorimotrices complètes au moment où elles se produisent. Situation nouvelle ? L'hippocampe retrouve l'expérience passée la plus proche par similarité cosinus. Un raisonnement fondé sur l'expérience, sans boucle d'entraînement. Il se souvient de ce qui a marché.</div>
+<div class="arch-layer-desc">Mémoire épisodique. Stocke les expériences sensorimotrices complètes au moment où elles se produisent. Situation nouvelle ? L'hippocampe retrouve l'expérience passée la plus proche par similarité cosinus. Un raisonnement fondé sur l'expérience. Il se souvient de ce qui a marché.</div>
 </div>
 <div class="arch-layer">
 <div class="arch-layer-name">
 Ganglions de la base
 <span class="arch-layer-freq">Sélection d'action</span>
 </div>
-<div class="arch-layer-desc">Le décideur. Évalue les trajectoires candidates en calculant l'énergie libre attendue, en équilibrant gain d'information (explorer l'inconnu) et atteinte des objectifs (rejoindre les états désirés). Retient la trajectoire à la fois sûre et informative. Une exploration intelligente sans fonction de récompense écrite à la main.</div>
+<div class="arch-layer-desc">Le décideur. Évalue les trajectoires candidates en calculant l'énergie libre attendue, en équilibrant gain d'information (explorer l'inconnu) et atteinte des objectifs (rejoindre les états désirés). Retient la trajectoire à la fois sûre et informative. L'exploration vient du calcul lui-même.</div>
 </div>
 </div>
 
 <div class="callout">
-Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. Pas de rétropropagation. Pas de descente de gradient. Pas de fonction de perte. Le cerveau s'adapte par prédiction et correction, le mécanisme que les systèmes nerveux biologiques utilisent depuis des centaines de millions d'années.
+Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. Le cerveau s'adapte par prédiction et correction, le mécanisme que les systèmes nerveux biologiques utilisent depuis des centaines de millions d'années.
 </div>
 </div>
 </section>
@@ -284,7 +292,8 @@ Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. P
 <div class="section-label">04 · Active Inference</div>
 <div class="prose">
 <p>L'Active Inference est la théorie du fonctionnement du cerveau de Karl Friston. L'idée centrale : tout système vivant minimise la surprise. Le cerveau entretient un modèle génératif du monde et prédit en permanence ce qu'il devrait percevoir. Quand la prédiction colle à la réalité, rien ne se passe. Quand il y a un écart, deux options : mettre à jour le modèle (perception) ou agir sur le monde pour rendre la prédiction vraie (action). Prédire, agir, corriger. En continu.</p>
-<p>C'est fondamentalement différent du RL. Les agents de reinforcement learning maximisent un signal de récompense et ont besoin de millions d'essais pour y arriver. Les agents en Active Inference n'ont pas besoin de fonction de récompense. Ils réduisent l'incertitude. L'exploration émerge naturellement des mathématiques. Le RL exige un entraînement massif hors ligne et casse hors de sa distribution. L'Active Inference fonctionne en temps réel et s'adapte à la volée parce qu'elle ne cesse jamais de mettre à jour son modèle.</p>
+<p>Le point de départ n'est pas le même que celui du reinforcement learning. Un agent de RL maximise une récompense et apprend par un très grand nombre d'essais. Un agent en Active Inference cherche d'abord à réduire son incertitude, donc il explore de lui-même et met à jour son modèle en continu.</p>
+<p>Mes expériences ont aussi montré la limite de cette idée prise seule. Sans aucun repère extérieur, le cerveau coordonne son corps mais il n'accomplit pas de tâche. La recherche actuelle garde donc cette base et lui ajoute une récompense minimale comme point d'ancrage, avec un modèle du monde qui lui permet de s'exercer en imagination.</p>
 <p>Chaque couche de l'architecture 20n implémente la minimisation de l'énergie libre. La moelle épinière minimise l'erreur proprioceptive. Le cervelet minimise l'erreur du modèle direct. Le cortex minimise l'erreur du modèle du monde. Les ganglions de la base minimisent l'énergie libre attendue sur les trajectoires futures. Un seul principe, appliqué à toutes les échelles.</p>
 </div>
 </div>
@@ -295,9 +304,9 @@ Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. P
 <!-- RESULTS -->
 <section>
 <div class="reveal">
-<div class="section-label">05 · Résultats et benchmarks</div>
+<div class="section-label">05 · Résultats</div>
 <div class="prose">
-<p>Validé sur trois morphologies standard dans <strong>MuJoCo</strong>. Un score de 1000 = la performance maximale atteignable.</p>
+<p>Testé sur trois corps standard du simulateur <strong>MuJoCo</strong>. Le tableau indique combien de pas de simulation le robot tient avant de tomber, sur un maximum de 1 000 par épisode.</p>
 </div>
 
 <table class="bench-table">
@@ -305,41 +314,39 @@ Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. P
 <tr>
 <th>Robot</th>
 <th>Articulations</th>
-<th>Score max</th>
-<th>Score moyen</th>
-<th>Statut</th>
+<th>Meilleur épisode</th>
+<th>Moyenne</th>
+<th>Lecture</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Walker2d</strong></td>
-<td>6 articulations (2D)</td>
-<td><span class="score-max">1000</span></td>
-<td><span class="score-val">952</span></td>
-<td><span class="status">Locomotion quasi parfaite</span></td>
+<td data-l="Articulations">6 articulations (2D)</td>
+<td data-l="Meilleur épisode"><span class="score-max">1000</span></td>
+<td data-l="Moyenne"><span class="score-val">952</span></td>
+<td data-l="Lecture"><span class="status">Tient presque tous les épisodes en entier</span></td>
 </tr>
 <tr>
 <td><strong>Ant</strong></td>
-<td>8 articulations (3D)</td>
-<td><span class="score-max">1000</span></td>
-<td><span class="score-val">667</span></td>
-<td><span class="status">Résolu</span></td>
+<td data-l="Articulations">8 articulations (3D)</td>
+<td data-l="Meilleur épisode"><span class="score-max">1000</span></td>
+<td data-l="Moyenne"><span class="score-val">667</span></td>
+<td data-l="Lecture"><span class="status">Tient l'épisode entier dans les meilleurs cas</span></td>
 </tr>
 <tr>
 <td><strong>Humanoid</strong></td>
-<td>17 articulations (3D)</td>
-<td><span class="score-val">474</span></td>
-<td>163</td>
-<td><span class="status">Benchmark le plus dur, en progression</span></td>
+<td data-l="Articulations">17 articulations (3D)</td>
+<td data-l="Meilleur épisode"><span class="score-val">474</span></td>
+<td data-l="Moyenne">163</td>
+<td data-l="Lecture"><span class="status">Le corps le plus difficile, il tombe encore tôt en moyenne</span></td>
 </tr>
 </tbody>
 </table>
 
 <div class="prose">
-<p><strong>Walker2d.</strong> Bipède planaire, 6 articulations. Score moyen de 952/1000. Locomotion quasi parfaite, démarche fluide et stable.</p>
-<p><strong>Ant.</strong> Quadrupède, 8 articulations, 3D complète. Max 1000, moyenne 667. Apprend à coordonner ses quatre pattes quelques secondes après le déploiement.</p>
-<p><strong>Humanoid.</strong> Le benchmark le plus dur de MuJoCo. 17 articulations, 3D complète, instable par nature. Actuellement à 474 en score max, en progression. Zéro entraînement, une fraction du calcul.</p>
-<p>Même cerveau, mêmes paramètres, pour chacun des corps ci-dessus. Aucun réentraînement entre les morphologies.</p>
+<p><strong>Ce qui marche.</strong> La même architecture a piloté des corps très différents, d'une fourmi à quatre pattes à un humanoïde à 17 articulations. Chaque robot y trouve sa propre coordination, sans aucune démonstration enregistrée.</p>
+<p><strong>Ce qui reste à résoudre.</strong> Coordonner un corps ne suffit pas à accomplir une tâche. Atteindre un but sur un corps complexe est le verrou sur lequel je travaille, et l'avantage de cette approche sur les méthodes classiques reste à démontrer.</p>
 </div>
 </div>
 </section>
@@ -351,44 +358,43 @@ Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. P
 <div class="reveal">
 <div class="section-label">06 · État et feuille de route</div>
 <div class="prose">
-<p>Opération solo, fondée et construite par Nick0 (Nicolas Philippe). Strasbourg, France. Projet de recherche indépendant, mené en parallèle d'une activité d'ingénierie freelance.</p>
-<p><strong>Première place à Innov Hack Paris 2026</strong> (150 participants). Le code est privé pour le moment, une ouverture partielle en open source est prévue.</p>
+<p>20n est un projet de recherche indépendant que je mène seul depuis Strasbourg. La recherche avance au rythme de mes missions en freelance, car ce sont elles qui la financent. Le code est privé.</p>
 </div>
 
 <div class="roadmap">
 <div class="roadmap-item">
-<div class="roadmap-phase current">Actuel</div>
+<div class="roadmap-phase current">Fait</div>
 <div class="roadmap-content">
-<h4>Validation de l'architecture de base</h4>
-<p>Plusieurs corps validés en simulation. Amélioration des performances sur Humanoid.</p>
+<h4>Un cerveau, plusieurs corps</h4>
+<p>La même architecture pilote plusieurs robots simulés dans MuJoCo.</p>
+</div>
+</div>
+<div class="roadmap-item">
+<div class="roadmap-phase current">Maintenant</div>
+<div class="roadmap-content">
+<h4>Financer la suite</h4>
+<p>Je mets mes compétences en IA au service des entreprises pour financer la recherche moi-même.</p>
 </div>
 </div>
 <div class="roadmap-item">
 <div class="roadmap-phase">Ensuite</div>
 <div class="roadmap-content">
-<h4>Plus de types de corps</h4>
-<p>Corps nageurs, morphologies de serpent, manipulateurs. Tout ce qui a des articulations et des actionneurs.</p>
+<h4>De la coordination à la tâche</h4>
+<p>Apprendre des gestes simples, puis les composer pour atteindre un but, sur plusieurs corps.</p>
 </div>
 </div>
 <div class="roadmap-item">
-<div class="roadmap-phase">T3 2026</div>
+<div class="roadmap-phase">Puis</div>
 <div class="roadmap-content">
-<h4>Transfert de la simulation au réel</h4>
-<p>L'Active Inference est par nature robuste aux écarts de modèle, ce qui rend le passage au réel plus naturel qu'avec les approches fondées sur le RL.</p>
+<h4>Un vrai robot</h4>
+<p>Sortir de la simulation et montrer que le même cerveau fonctionne sur du matériel réel.</p>
 </div>
 </div>
 <div class="roadmap-item">
-<div class="roadmap-phase">T4 2026</div>
+<div class="roadmap-phase">Le but</div>
 <div class="roadmap-content">
-<h4>Démo sur matériel réel</h4>
-<p>Première preuve que l'architecture fonctionne hors simulation.</p>
-</div>
-</div>
-<div class="roadmap-item">
-<div class="roadmap-phase">2027</div>
-<div class="roadmap-content">
-<h4>Commercialisation</h4>
-<p>Licence du cerveau aux fabricants de robots.</p>
+<h4>Une entreprise de recherche</h4>
+<p>Bâtir une entreprise d'IA et de robotique qui donne un cerveau à n'importe quel robot.</p>
 </div>
 </div>
 </div>
@@ -403,7 +409,7 @@ Les cinq couches sont unifiées par le <strong>Free Energy Principle</strong>. P
 <div class="section-label">07 · Liens</div>
 <div class="links-row">
 <a href="https://20n.dev" target="_blank" class="link-btn primary">20n.dev</a>
-<a href="https://github.com/Nick0-ai/20n" target="_blank" class="link-btn secondary">GitHub</a>
+<a href="https://youtu.be/HqdzPdKhQFQ" target="_blank" rel="noopener" class="link-btn secondary">Voir la démo</a>
 <a href="mailto:nick0@20n.dev" class="link-btn secondary">nick0@20n.dev</a>
 <a href="/" class="link-btn secondary">&larr; Retour au portfolio</a>
 </div>

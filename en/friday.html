@@ -138,12 +138,12 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <div class="metric-label">On device</div>
 </div>
 <div class="metric-card">
-<div class="metric-val">0</div>
-<div class="metric-label">APIs used</div>
+<div class="metric-val">82M</div>
+<div class="metric-label">Vision parameters</div>
 </div>
 <div class="metric-card">
-<div class="metric-val">V2</div>
-<div class="metric-label">Final version</div>
+<div class="metric-val">46 ms</div>
+<div class="metric-label">Per inference</div>
 </div>
 </div>
 </div>
@@ -152,9 +152,9 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <div class="content-section reveal">
 <div class="content-label">How it worked</div>
 <h2 class="content-heading">See the screen, understand it, act on it</h2>
-<p>Friday continuously screenshotted the display, ran OCR and vision models on it, and built a mental model of everything visible: buttons, text fields, menus, windows. From that understanding, it decided what to do next.</p>
+<p>Friday continuously screenshotted the display, ran OCR and a custom vision model with 82 million parameters on it, which answered in 46 ms on the Mac itself. It used them to build a mental model of everything visible: buttons, text fields, menus, windows. From that understanding, it decided what to do next.</p>
 <p>It could click, type, scroll, switch apps, and chain multi step workflows across different programs. For complex tasks, it used chain of thought reasoning to break the problem down and execute each step in sequence.</p>
-<p>The most interesting behavior was tool delegation. Friday understood which app was best for which job. Need to write something? It opened ChatGPT. Build a presentation? Gamma. Design work? Canva. Research? Perplexity. It picked the right tool, just like you would.</p>
+<p>The most interesting behavior was tool delegation. Friday understood which app was best for which job. Need to write something? It opened ChatGPT. Build a presentation? Gamma. Design work? Canva. Research? Perplexity. It picked the right tool and used it through the screen, just like you would.</p>
 
 <div class="pipeline">
 <span class="step">1. Screenshot</span> <span class="desc">capture the full screen at regular intervals</span>
@@ -234,6 +234,7 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <p>Intentionally minimal. Just what's needed to capture the screen, understand it, reason about it, and act on it.</p>
 <div class="stack-row">
 <span class="stack-tag">Python</span>
+<span class="stack-tag">PyTorch</span>
 <span class="stack-tag">Computer Vision</span>
 <span class="stack-tag">OCR (Tesseract)</span>
 <span class="stack-tag">pyautogui</span>

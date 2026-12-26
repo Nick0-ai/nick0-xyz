@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer</title>
-<meta name="description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
-<meta property="og:title" content="Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer">
-<meta property="og:description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
+<title>Nicolas Philippe (Nick Halton) · Founder of 20n, freelance AI engineer</title>
+<meta name="description" content="Founder of 20n, a robotics research lab, and freelance AI engineer. LLM agents, Python, Django, FastAPI, React. Available fully remote.">
+<meta property="og:title" content="Nicolas Philippe (Nick Halton) · Founder of 20n, freelance AI engineer">
+<meta property="og:description" content="Founder of 20n, a robotics research lab, and freelance AI engineer. LLM agents, Python, Django, FastAPI, React. Available fully remote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nick0.xyz">
 <meta property="og:image" content="https://www.nick0.xyz/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nicolas Philippe, freelance Python, Django and AI developer">
+<meta property="og:image:alt" content="Nicolas Philippe, founder of 20n and freelance AI engineer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nicolas Philippe (Nick Halton) · Freelance Python, Django and AI developer">
-<meta name="twitter:description" content="Freelance full stack and AI developer. Django, FastAPI, LLM agents, automations. Available now, fully remote. Strasbourg, France.">
+<meta name="twitter:title" content="Nicolas Philippe (Nick Halton) · Founder of 20n, freelance AI engineer">
+<meta name="twitter:description" content="Founder of 20n, a robotics research lab, and freelance AI engineer. LLM agents, Python, Django, FastAPI, React. Available fully remote.">
 <meta name="twitter:image" content="https://www.nick0.xyz/og-image.png">
 <link rel="alternate" hreflang="fr" href="https://www.nick0.xyz/">
 <link rel="alternate" hreflang="en" href="https://www.nick0.xyz/en/">
@@ -30,7 +30,7 @@
   "@type": "Person",
   "name": "Nicolas Philippe",
   "alternateName": "Nick Halton",
-  "jobTitle": "Freelance Python, Django and AI developer",
+  "jobTitle": "Founder of 20n, freelance AI engineer",
   "url": "https://www.nick0.xyz",
   "email": "mailto:nick0@20n.dev",
   "address": {"@type": "PostalAddress", "addressLocality": "Strasbourg", "addressCountry": "FR"},
@@ -127,7 +127,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between}
 .band-head{margin-bottom:24px}
 .band-name{font-family:var(--serif);font-size:clamp(30px,4.5vw,46px);font-weight:400;letter-spacing:-.02em;line-height:1.05}
 .band-body{font-size:15px;color:var(--dim);line-height:1.85;max-width:640px;margin-bottom:28px}
-.band-foot{margin-top:0}
+.band-foot{margin-top:0;display:flex;flex-wrap:wrap;gap:12px 32px}
 .band-viz{flex-shrink:0;width:180px}
 .band-viz img{width:100%;mix-blend-mode:multiply;opacity:.8;-webkit-user-drag:none;user-select:none;pointer-events:none}
 .arr{font-family:var(--mono);font-size:13px;font-weight:500;display:inline-block;transition:transform .15s}
@@ -225,6 +225,10 @@ footer span{font-family:var(--mono);font-size:11px;color:var(--muted)}
 @media(max-width:480px){
   .w{width:84%}
   .nr a:not(.cta):not(.fl){display:none}
+  .nl,.nr .cta{white-space:nowrap}
+  .nl{font-size:18px}
+  .nr{gap:12px}
+  .nr .cta{padding:6px 12px}
   .hero{padding:140px 0 60px}
   .hero .w{flex-direction:column;align-items:flex-start}
   .hero-right{width:100%;max-width:280px;margin:24px auto 0}
@@ -342,7 +346,7 @@ nav.s{border-bottom-color:var(--line)}
 <body>
 
 <div class="scroll-bar" aria-hidden="true"></div>
-<nav><div class="w"><a href="#" class="nl">Nicolas Philippe</a><div class="nr"><span class="lang"><a href="/" class="fl" aria-label="Français" lang="fr">🇫🇷</a><a href="/en/" class="fl on" aria-label="English" lang="en">🇬🇧</a></span><a href="#services">Services</a><a href="#missions">Work</a><a href="#contact" class="cta">Contact me</a></div></div></nav>
+<nav><div class="w"><a href="#" class="nl">Nicolas Philippe</a><div class="nr"><span class="lang"><a href="/" class="fl" aria-label="Français" lang="fr">🇫🇷</a><a href="/en/" class="fl on" aria-label="English" lang="en">🇬🇧</a></span><a href="#vingtn">20n</a><a href="#missions">Work</a><a href="#services">Services</a><a href="#contact" class="cta">Contact me</a></div></div></nav>
 
 <!-- HERO -->
 <section class="hero">
@@ -350,11 +354,11 @@ nav.s{border-bottom-color:var(--line)}
     <div class="hero-text">
       <h1>Nicolas Philippe</h1>
       <div class="hero-alias">Nick Halton online</div>
-      <div class="hero-sub">Freelance Python, Django and AI developer.</div>
-      <p class="hero-desc">I design and ship production systems, from back-end to AI agents. Available now, fully remote.</p>
+      <div class="hero-sub">Founder of 20n, AI and full stack engineer.</div>
+      <p class="hero-desc">I founded 20n to give any robot a brain that can learn its own body. Today I put those skills to work for companies, from AI agents to full products in production. Available fully remote.</p>
       <div class="hero-ctas">
         <a href="mailto:nick0@20n.dev" class="hlink">Contact me &rarr;</a>
-        <a href="#services" class="hlink hlink-s">See my services &darr;</a>
+        <a href="#missions" class="hlink hlink-s">See my work &darr;</a>
       </div>
     </div>
     <div class="hero-right">
@@ -365,6 +369,63 @@ nav.s{border-bottom-color:var(--line)}
       <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.74 3.74 0 013.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11-.01-4.13 2.06 2.06 0 01.01 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77A1.75 1.75 0 000 1.73v20.54A1.75 1.75 0 001.77 24h20.45A1.76 1.76 0 0024 22.27V1.73A1.76 1.76 0 0022.22 0z"/></svg></a>
       <a href="https://20n.dev" target="_blank" rel="noopener" aria-label="20n"><img src="/20n-logo.png" alt="20n" class="ico-20n"></a>
     </div>
+    </div>
+  </div>
+</section>
+
+<!-- 20n -->
+<section class="band" id="vingtn">
+  <div class="w">
+    <div class="band-grid">
+      <div class="band-content">
+        <div class="band-head rv">
+          <div class="band-name"><span class="band-name-text">20n, one brain for any robot</span></div>
+        </div>
+        <p class="band-body rv">20n is my robotics research lab. The idea is that a single artificial brain can live in any robot body and learn to use it, the way a living being does. The same architecture has already driven several robots in simulation, from an ant to a humanoid, on a laptop processor. The next step is to make it accomplish real tasks.</p>
+        <div class="band-foot rv"><a href="/en/20n" class="arr">Read the research &rarr;</a><a href="https://youtu.be/HqdzPdKhQFQ" target="_blank" rel="noopener" class="arr">Watch the demo &rarr;</a></div>
+      </div>
+      <div class="band-viz rv"><img src="/brain-ascii.gif" alt="Visualization" draggable="false" oncontextmenu="return false"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="projects" id="missions">
+  <div class="w">
+    <h2 class="rv clip-reveal"><span class="clip-inner">Work</span></h2>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Friday</span><span class="pj-date">2025 &middot; 2026</span></div>
+      <p class="pj-desc">An autonomous AI agent on macOS. Screen perception through an 82-million-parameter vision model I trained myself, 46&nbsp;ms local inference, keyboard and mouse control. It opened applications, wrote emails and switched between tools on its own, with no cloud. Proof that I can design, train and ship a complete AI system, from the model to the interface.</p>
+      <div class="pj-link"><a href="/en/friday" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">PAACT</span><span class="pj-date">2026</span></div>
+      <p class="pj-desc">First place at Innov Hack Paris out of 150 participants, at my first hackathon. Back home, I built the full iOS app in seven days and shipped it in beta on TestFlight, learning Swift and SwiftUI along the way. My execution speed, measured.</p>
+      <div class="pj-link"><a href="/en/paact" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Production CRM, DATA MARKET</span><span class="pj-date">2026 &middot; occasional missions</span></div>
+      <p class="pj-desc">Development and maintenance of a Django CRM used in production, through occasional missions. REST API with Django REST Framework, PostgreSQL, MeiliSearch search engine, webhook integrations, CI/CD on DigitalOcean. Working on an existing codebase with tickets and code review.</p>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Wattless + Eve</span><span class="pj-date">2026 &middot; Hack'Europe</span></div>
+      <p class="pj-desc">Built during Hack'Europe at Paris-Saclay, one of the largest student hackathons in Europe. Wattless tracked GPU spend and carbon emissions across several cloud providers. Eve, built on top of it, turned a natural-language description into a deployed, monitored AI model. I handled the front-end and the back-end with William Miserolle.</p>
+      <div class="pj-link"><a href="/en/wattless" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">GlowGum</span><span class="pj-date">2025</span></div>
+      <p class="pj-desc">An e-commerce brand built alone: suppliers, packaging, online store, and 12,000 TikTok followers in fifteen days without ads. Proof that I understand my clients' business, not just their code.</p>
+      <div class="pj-link"><a href="/en/glowgum" class="arr">Case study &rarr;</a></div>
+    </div>
+
+    <div class="pj rv">
+      <div class="pj-top"><span class="pj-name">Web freelancing</span><span class="pj-date">since 2022</span></div>
+      <p class="pj-desc">My first clients at 16, knocking on the doors of local businesses in my region. Prospecting, negotiating, designing, delivering. Freelancing is not new to me, it is where I come from.</p>
     </div>
   </div>
 </section>
@@ -388,68 +449,8 @@ nav.s{border-bottom-color:var(--line)}
       </div>
       <div class="sv-item">
         <h3>Full stack and mobile</h3>
-        <p>React and TypeScript interfaces, iOS apps in Swift and SwiftUI. From mockup to the App Store.</p>
+        <p>React and TypeScript interfaces, iOS apps in Swift and SwiftUI. From mockup to release.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- RIGHT NOW -->
-<section class="projects" id="missions">
-  <div class="w">
-    <h2 class="rv clip-reveal"><span class="clip-inner">Right now</span></h2>
-
-    <div class="pj pj-feat rv">
-      <div class="pj-tag">Ongoing mission</div>
-      <div class="pj-top"><span class="pj-name">Production CRM for DATA MARKET</span><span class="pj-date">2026 &middot; ongoing</span></div>
-      <p class="pj-desc">Development and maintenance of a Django CRM in production for a repeat client. REST API with Django REST Framework, PostgreSQL, MeiliSearch search engine, webhook integrations, CI/CD on DigitalOcean. Working on an existing codebase with tickets and code review.</p>
-    </div>
-
-    <div class="pj-sub rv">Shipped projects</div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Friday</span><span class="pj-date">2025 &middot; 2026</span></div>
-      <p class="pj-desc">An autonomous AI agent on macOS. Screen perception through an 82-million-parameter vision model I trained myself, 46&nbsp;ms local inference, keyboard and mouse control. It opened applications, wrote emails and switched between tools on its own, with no cloud. Proof that I can design, train and ship a complete AI system, from the model to the interface.</p>
-      <div class="pj-link"><a href="/en/friday" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">PAACT</span><span class="pj-date">2026</span></div>
-      <p class="pj-desc">First place at Innov Hack Paris out of 150 participants, at my first hackathon. Back home, I designed and published the full iOS app in seven days, learning Swift and SwiftUI along the way. My execution speed, measured.</p>
-      <div class="pj-link"><a href="/en/paact" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Wattless + Eve</span><span class="pj-date">2026 &middot; Hack'Europe</span></div>
-      <p class="pj-desc">Built during Hack'Europe at Paris-Saclay, one of the largest student hackathons in Europe. Wattless tracked GPU spend and carbon emissions across several cloud providers. Eve, built on top of it, turned a natural-language description into a deployed, monitored AI model. I handled the front-end and the back-end with William Miserolle.</p>
-      <div class="pj-link"><a href="/en/wattless" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">GlowGum</span><span class="pj-date">2025</span></div>
-      <p class="pj-desc">An e-commerce brand built alone: suppliers, packaging, online store, and 12,000 TikTok followers in fifteen days without ads. Proof that I understand my clients' business, not just their code.</p>
-      <div class="pj-link"><a href="/en/glowgum" class="arr">Case study &rarr;</a></div>
-    </div>
-
-    <div class="pj rv">
-      <div class="pj-top"><span class="pj-name">Web freelancing</span><span class="pj-date">since 2022</span></div>
-      <p class="pj-desc">My first clients at 16, knocking on the doors of local businesses in my region. Prospecting, negotiating, designing, delivering. Freelancing is not new to me, it is where I come from.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 20n -->
-<section class="band">
-  <div class="w">
-    <div class="band-grid">
-      <div class="band-content">
-        <div class="band-head rv">
-          <div class="band-name"><span class="band-name-text">20n, my research lab</span></div>
-        </div>
-        <p class="band-body rv">Alongside my client work, I run 20n, a personal research project in robotics: a motor control architecture inspired by neuroscience, tested in simulation on several robot morphologies in MuJoCo. It is my most demanding training ground: physics simulation, PyTorch, experiment pipelines, scientific rigour. Everything I learn there feeds into the work I ship for my clients.</p>
-        <div class="band-foot rv"><a href="/en/20n" class="arr">Read more &rarr;</a></div>
-      </div>
-      <div class="band-viz rv"><img src="/brain-ascii.gif" alt="Visualization" draggable="false" oncontextmenu="return false"></div>
     </div>
   </div>
 </section>
@@ -463,8 +464,9 @@ nav.s{border-bottom-color:var(--line)}
         <div class="ti"><div class="ti-yr">2012 &middot; 2024</div><h4>Competitive swimming</h4><p>Twelve years in the pool, since I was six. Waking up before dawn, cold water, the discipline of showing up every day.</p></div>
         <div class="ti"><div class="ti-yr">2020</div><h4>First lines of code</h4><p>I started programming at fourteen, during Covid. Alone with a laptop, I learned Python by building trading bots. The obsession never left.</p></div>
         <div class="ti"><div class="ti-yr">2022</div><h4>First web clients</h4><p>At sixteen, still in high school, I knocked on the doors of local businesses in my region to sell them websites. Prospecting, negotiating, designing, delivering.</p></div>
-        <div class="ti"><div class="ti-yr">2025</div><h4>Dropping out</h4><p>I stopped my studies at nineteen to go all in on code and research. That same year, my work earned me an invitation to a Y Combinator startup's hacker house and to Stripe Sessions.</p></div>
-        <div class="ti"><div class="ti-yr">Today</div><h4>Full-time freelance</h4><p>I am twenty. I ship freelance work full time and keep my research going with 20n. The rest I learn along the way.</p></div>
+        <div class="ti"><div class="ti-yr">2025</div><h4>Dropping out</h4><p>I stopped my studies at nineteen to go all in on code and research.</p></div>
+        <div class="ti"><div class="ti-yr">2026</div><h4>From Paris to San Francisco</h4><p>First place at Innov Hack Paris in January. In the spring, my work earned me an invitation to San Francisco, to the hacker house of a Y Combinator startup, then to Stripe Sessions. I was also selected by Alpine Valley, a founder residency in a castle in Austria.</p></div>
+        <div class="ti"><div class="ti-yr">Today</div><h4>Freelancing to fund what comes next</h4><p>I am twenty. My freelance missions fund the next step of 20n, because my goal is to build an AI and robotics research company.</p></div>
       </div>
     </div>
   </div>
@@ -497,7 +499,7 @@ nav.s{border-bottom-color:var(--line)}
 <section class="ct" id="contact">
   <div class="w rv">
     <h2>Something to ship?</h2>
-    <p>Tell me what you need in a few lines. I reply fast and I will tell you honestly whether I am the right fit for the job. I work from Strasbourg, fully remote, at a day rate of &euro;450.</p>
+    <p>Tell me what you need in a few lines. I reply fast and I will tell you honestly whether I am the right fit for the job. I work from Strasbourg, fully remote.</p>
     <a href="mailto:nick0@20n.dev" class="ce">nick0@20n.dev</a>
     <div class="cl">
       <a href="https://linkedin.com/in/nick0-" target="_blank" rel="noopener">LinkedIn</a>

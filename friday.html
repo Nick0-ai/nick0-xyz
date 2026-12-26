@@ -138,12 +138,12 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <div class="metric-label">En local</div>
 </div>
 <div class="metric-card">
-<div class="metric-val">0</div>
-<div class="metric-label">API utilisée</div>
+<div class="metric-val">82 M</div>
+<div class="metric-label">Paramètres de vision</div>
 </div>
 <div class="metric-card">
-<div class="metric-val">V2</div>
-<div class="metric-label">Version finale</div>
+<div class="metric-val">46 ms</div>
+<div class="metric-label">Par inférence</div>
 </div>
 </div>
 </div>
@@ -152,9 +152,9 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <div class="content-section reveal">
 <div class="content-label">Fonctionnement</div>
 <h2 class="content-heading">Voir l'écran, le comprendre, agir dessus</h2>
-<p>Friday capturait l'écran en continu, y appliquait de l'OCR et des modèles de vision, puis construisait un modèle mental de tout ce qui était visible : boutons, champs de texte, menus, fenêtres. À partir de cette compréhension, il décidait de l'action suivante.</p>
+<p>Friday capturait l'écran en continu, y appliquait de l'OCR et un modèle de vision maison de 82 millions de paramètres, qui répondait en 46 ms sur le Mac lui-même. Il construisait ainsi un modèle mental de tout ce qui était visible : boutons, champs de texte, menus, fenêtres. À partir de cette compréhension, il décidait de l'action suivante.</p>
 <p>Il pouvait cliquer, taper, faire défiler, changer d'application et enchaîner des tâches en plusieurs étapes à travers différents programmes. Face à un problème complexe, il utilisait un raisonnement en chaîne de pensée pour le découper et exécuter chaque étape dans l'ordre.</p>
-<p>Le comportement le plus intéressant : la délégation d'outils. Friday savait quelle application convenait à quel travail. Besoin d'écrire un texte ? Il ouvrait ChatGPT. De monter une présentation ? Gamma. De faire du design ? Canva. De chercher une info ? Perplexity. Il choisissait le bon outil, comme vous l'auriez fait.</p>
+<p>Le comportement le plus intéressant : la délégation d'outils. Friday savait quelle application convenait à quel travail. Besoin d'écrire un texte ? Il ouvrait ChatGPT. De monter une présentation ? Gamma. De faire du design ? Canva. De chercher une info ? Perplexity. Il choisissait le bon outil et s'en servait par l'écran, comme vous l'auriez fait.</p>
 
 <div class="pipeline">
 <span class="step">1. Capture d'écran</span> <span class="desc">capturer l'écran complet à intervalles réguliers</span>
@@ -234,6 +234,7 @@ footer p{font-size:12px;color:#bbb;font-family:'DM Mono',monospace}
 <p>Volontairement minimal. Juste ce qu'il faut pour capturer l'écran, le comprendre, raisonner dessus et agir.</p>
 <div class="stack-row">
 <span class="stack-tag">Python</span>
+<span class="stack-tag">PyTorch</span>
 <span class="stack-tag">Vision par ordinateur</span>
 <span class="stack-tag">OCR (Tesseract)</span>
 <span class="stack-tag">pyautogui</span>
